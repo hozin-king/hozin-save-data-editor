@@ -1,0 +1,10 @@
+name = "save-editor-update"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[r2_buckets]]
+binding = "APK_BUCKET"
+bucket_name = "save-editor-apk"
+
+# Route di domain user (atur juga di dashboard bila perlu):
+# hozinking.my.id/app-update/*
