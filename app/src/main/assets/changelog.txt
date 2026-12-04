@@ -1,0 +1,3301 @@
+# Save Data Editor v1.76.0
+
+- PUBG Mobile: daftar berkas pak sekarang tetap tinggal di belakang — membuka pak menampilkan daftar isinya di atas daftar pak, dan menutupnya mengembalikanmu ke daftar pak yang sama persis (posisi gulir utuh, tanpa memindai ulang). Berlaku juga untuk daftar mod BUSSID.
+- PUBG Mobile: pratinjau berkas Lua hasil kompilasi (bytecode) kini bisa dibaca langsung di aplikasi — tampil nama sumber, jumlah fungsi, dan isi string konstantanya yang sudah terdekripsi, bukan lagi teks biner acak. Berkas Lua teks sumber tetap tampil sebagai teks biasa seperti sebelumnya.
+
+# Save Data Editor v1.75.1
+
+- Perbaikan tampilan: tombol di bawah semua popup (misalnya EKSTRAK SEMUA dan TUTUP) yang di perangkatmu tampil gelap dengan tulisan gelap sehingga hampir tidak terbaca, kini tampil hijau terang dengan tulisan putih tebal — warnanya disamakan dengan tombol layar utama.
+
+# Save Data Editor v1.75.0
+
+- Game baru di katalog: "BUSSID — Lihat & Ekstrak Mod" untuk Bus Simulator Indonesia — penampil baca-saja berkas mod .bussidmod; ini belum editor dan berkas mod tidak diubah sama sekali. Buka mod kendaraan maupun mod peta: lihat info dan data modnya (termasuk data fisika kendaraan dan titik-titik peta), pratinjau teksturnya langsung dalam daftar grid, lihat daftar mesh-nya, lalu ekstrak tekstur (PNG/KTX) dan mesh (OBJ) ke folder "Bussid TOOL" di penyimpanan. Mod bisa dibuka dari katalog, dari tombol Buka File Save, maupun dari penjelajah root — berkas dikenali dari isinya, bukan hanya dari nama akhirnya. Semua proses berjalan di latar supaya tetap ringan; popup progres ekspor tidak bisa tertutup tidak sengaja dan tombol Batalkan benar-benar menghentikan ekspornya.
+
+# Save Data Editor v1.74.2
+
+- PUBG Mobile: daftar isi pak kini bisa diurutkan — urutan bawaan pak, abjad A–Z, terbesar dulu, atau terkecil dulu. Tombol urutannya ada di bagian atas daftar dan berlaku untuk hasil pencarian/saringan yang sedang tampil.
+- PUBG Mobile: berkas gambar yang bisa ditampilkan kini muncul sebagai gambar kecil langsung di baris daftarnya, tanpa perlu diketuk dulu. Gambar dimuat ringan di latar (diperkecil dulu dan ada batas ingatannya), jadi daftar tetap lancar digulir.
+- PUBG Mobile: pratinjau gambar bisa dicubit untuk memperbesar sampai 8 kali dan digeser; ketuk dua kali untuk kembali pas layar. Pratinjau teks juga bisa dicubit untuk mengubah ukuran huruf (seperti di MT Manager), dan teksnya kini bisa dipilih dan disalin.
+- PUBG Mobile: pratinjau kini jujur soal isi berkas — berkas Lua hasil kompilasi diberi catatan bahwa isinya bytecode (bukan teks sumber), berkas .bnk diberi catatan bahwa isinya bank suara Wwise, dan berkas biner (misalnya data bahasa .res) tidak lagi ditampilkan sebagai teks sampah, melainkan diberi catatan bahwa berkasnya biner.
+- PUBG Mobile: membuka pak besar kini menampilkan popup "Membuka" berisi tahap yang sedang berjalan dan hitungan entri yang sudah dibaca, jadi tidak terasa menggantung tanpa kabar.
+- Semua popup: tombol di bagian bawah popup (misalnya EKSTRAK SEMUA dan TUTUP) kini tampil sebagai tombol hijau berisi dengan tulisan gelap yang jelas terbaca — tidak lagi tulisan hijau gelap di atas latar gelap.
+- Semua popup: gaya tombol hijau itu kini berlaku di SEMUA popup aplikasi, tidak ada lagi popup yang tertinggal. Berkas yang dibuka lewat tombol Buka File Save kini dikenali lebih luas: berkas .pak langsung membuka penampil PUBG, dan berkas gambar, teks, Lua, serta audio (termasuk catatan info untuk .bnk/.wem) langsung membuka pratinjau yang sama seperti di dalam penampil — berkas yang memang bukan save dan tidak bisa dipratinjau tetap menerima pesan tidak dikenal seperti sebelumnya. Popup memuat kini juga tampil saat pemindaian awal penampil PUBG. Sesudah ekstrak selesai kini ada tombol Buka Folder dan Buka Dengan… untuk hasil ekstraknya, dan menutup popup ekstrak tidak lagi ikut menutup daftar di bawahnya. Popup progres tidak bisa hilang sendiri (hanya tertutup lewat tombolnya), dan mengetuk chip saringan berulang-ulang tidak lagi membuat aplikasi terasa berat.
+
+# Save Data Editor v1.74.1
+
+- PUBG Mobile: daftar berkas pak kini dikelompokkan menurut asalnya — pak dari folder game (Android/data — Saved/Paks) dan pak dari dalam OBB (Android/obb) tampil di bawah judul kelompoknya masing-masing, bukan lagi satu daftar campur.
+- PUBG Mobile: pak di folder Saved/Paks yang sebelumnya hanya bisa terdaftar tetapi gagal dibuka (misalnya berkas map) kini bisa dibuka dan diekstrak: bila proses aplikasi tidak bisa membukanya langsung, aplikasi menyalinnya lebih dulu lewat root ke cache-nya sendiri lalu membukanya dari salinan itu. Perlu root aktif; batas salinan 512 MB per berkas; berkas asli game tidak diubah sama sekali, dan cara buka pak dari OBB tidak berubah.
+
+# Save Data Editor v1.74.0
+
+- Game baru di katalog: "PUBG Mobile — Lihat & Ekstrak", penampil baca-saja untuk berkas .pak PUBG Mobile — ini BUKAN editor save dan berkas asli game tidak diubah sama sekali. Buka pak dari folder Saved/Paks game atau pak yang berada di dalam OBB, lihat seluruh daftar isinya (ada pencarian nama dan saringan kategori: Gambar, Suara, Lua, Teks & Config, 3D, Data UE, Lainnya), pratinjau gambar/teks/suara langsung, lalu ekstrak berkas pilihanmu — satu berkas, hasil saringan, atau semuanya — ke folder "Pak TOOL" di penyimpanan. Hasil ekstraknya sudah terdekripsi dan terdekompresi otomatis, jadi berkasnya polos dan siap dibuka (gambar tampil sebagai gambar, suara bisa diputar, Lua terbaca sebagai teks). Model 3D diekstrak utuh sebagai pasangan .uasset/.uexp untuk dibuka dengan alat PC. Ekstraksi berjalan ringan tanpa memuat berkas raksasa ke memori, dengan dialog progres yang menampilkan persen, hitungan berkas, nama berkas yang sedang diproses, dan catatan jalannya — dialognya tidak bisa tertutup tidak sengaja; berhenti hanya lewat tombol Batalkan (berkas yang sudah selesai tetap tersimpan) atau sesudah selesai.
+
+# Save Data Editor v1.73.0
+
+- Tombol baru "EDIT SEMUA" di panel setiap game dan di bawah tombol Pilih Game: membuka SATU formulir berisi seluruh kolom nilai yang bisa diedit dari berkas yang sedang terbuka — tidak perlu lagi membuka grup atau entri satu per satu. Ubah kolom mana pun di satu tempat, ketuk "Tahan Nilai", dan semua perubahan tertahan sekaligus; Simpan File tetap langkah terpisah seperti biasa. Edit manual tetap bebas: nilai di luar rentang wajar tidak ditolak, tetapi aplikasi menampilkan peringatan keras yang menyebut kolomnya sesudah nilai ditahan (dan sekali lagi saat menyimpan, seperti sebelumnya). Untuk berkas raksasa — misalnya data CDN Plants vs. Zombies 2 dengan ribuan kolom — formulir tampil per bagian yang bisa dibuka satu per satu supaya tetap ringan; ketuk judul bagiannya untuk membuka isian di dalamnya. Kolom level tanaman PvZ 2 mengikuti gerbang Mode Edit Level seperti biasa. Berkas yang memang tidak punya kolom nilai (misalnya profil lokal/global PvZ 2 yang editnya lewat tombol aksi, atau appdata SimCity yang isinya info) akan diberi tahu bahwa formulirnya kosong.
+
+# Save Data Editor v1.72.0
+
+- Plants vs. Zombies 2: grup tombol baru "PAKET TEMPUR" di panel berkas data CDN. Isinya tombol-tombol sekali klik untuk bertempur: HP semua tanaman 9999, Damage 9999 untuk aksi yang memang punya angka damage di berkas ini, cooldown awal semua tanaman 0, isi ulang semua tanaman 0 (tanpa tunggu — satu tombol; dialognya tetap memperingatkan nilai 0 ini belum pernah dipakai game dan belum teruji), biaya matahari semua tanaman 0, bank matahari maksimum 99999, sun awal per level 9999, dan mesin rumput yang kembali seketika. Level yang belum punya mesin rumput bisa ditambahi modulnya lewat tombol Percobaan tersendiri. Dialog damage menyebut persis berapa aksi proyektil yang dilewati — damage mereka tersimpan di data dasar game, bukan di berkas CDN. Semua tombol tetap lewat cadangan otomatis + peringatan PushKey + konfirmasi simpan seperti edit CDN lainnya, dan hasilnya belum teruji di perangkat.
+- Plants vs. Zombies 2: pembaca format RTON kini lengkap — seluruh 40 token format dikenali di berkas profil maupun berkas CDN, termasuk satu perbaikan bug lama pada token angka 0x28 yang payload-nya ternyata varint (dulu dibaca 1 byte; selamat selama ini hanya karena semua nilai di berkas Kas kecil). Bila suatu saat game menulis token yang belum dikenal, editor sekarang menyimpannya apa adanya dan menuliskannya kembali persis sama (tampil hanya-lihat di panel generik) alih-alih menolak berkasnya — asalkan sisa berkas terbukti utuh sampai akhir; bila tebakannya ambigu, berkas tetap ditolak demi keamanan.
+
+# Save Data Editor v1.71.0
+
+- Edit manual lewat entri sekarang bebas untuk SEMUA game: nilai di luar rentang wajar tidak lagi ditolak saat menyimpan. Sebagai gantinya, aplikasi menampilkan satu peringatan keras yang menyebut entri, nilai yang kamu ketik, dan aturan yang dilanggar — kamu yang memutuskan tetap simpan atau batal. Ini berlaku juga untuk yang sebelumnya ditolak diam-diam atau diblokir keras: Level Akun Cooking Fever, mata uang/level/paket/mastery/power-up Plants vs. Zombies 2 (termasuk mastery untuk tanaman yang belum level maksimum), nama perusahaan Bus Company Manager, serta nama kota/bio/ID akun SimCity. Nilai yang bukan angka tetap ditolak karena akan merusak berkas. Tombol-tombol sekali klik tetap mengikuti batas logika game seperti sebelumnya.
+- Orang Susah Simulator: dua perbaikan di balik layar — penghitung total halal/haram/curian sekarang benar-benar bisa ditulis negatif sesudah kamu menyetujui peringatan edit bebas (sebelumnya disetujui dialog tapi gagal ditulis), dan pesan kesalahan sekarang menyebut entri yang bermasalah dengan benar.
+- Plants vs. Zombies 2: SEMUA berkas .rton di folder CDN sekarang bisa dibuka — bukan hanya tiga berkas data tanaman. Berkas lain (mis. chaosdimension dan berkas-berkas level) tampil sebagai pohon data apa adanya: angka dan nilai true/false bisa diedit, teks hanya-lihat. Berkas .rton yang dibuka dari luar folder CDN pun sekarang dikenali dari isinya selama formatnya cocok.
+- Plants vs. Zombies 2: profil (pp.dat) yang ditarik dari server EA sesudah login sekarang bisa dibuka dan diedit juga — sebelumnya ditolak sebagai "tidak valid" karena server memakai satu bentuk penulisan angka nol yang berbeda. Berkas server tetap terbaca dan tertulis persis sama.
+- Dialog isian tidak lagi tertutup saat kamu menyentuh area di luar kotak dialog — termasuk dialog Edit Info Player yang dulu isiannya hilang. Dialog sekarang hanya tertutup lewat tombolnya.
+- Pembaruan aplikasi: bila APK versi baru sudah pernah terunduh dan masih cocok, Cek Update langsung menawarkan pemasangan tanpa mengunduh ulang. APK unduhan yang sudah terpasang dibersihkan otomatis pada pembukaan aplikasi berikutnya. (Sumber unduh tidak berubah.)
+
+# Save Data Editor v1.70.0
+
+- PvZ 2: tombol baru "MAX Semua Tanaman" di grup TANAMAN — menaikkan semua tanaman yang kamu miliki ke level maksimum ASLINYA masing-masing (ada yang mentok di 10, 15, atau 20 menurut data game) sekaligus mastery 200, dalam satu kali simpan. Sebelum ditahan, dialognya menyebut jumlah tanaman dan total biaya sah (paket + koin) yang kamu lewati. Paket biji yang sudah terkumpul tidak diubah.
+- PvZ 2: "Buka Semua Tanaman" diperbarui ke v2. Versi sebelumnya terbukti tidak membuka tanaman di perangkat; v2 kini juga menaikkan paket biji tiap tanaman sampai ambang bukanya menurut data game (itulah angka "x/ambang" yang ditampilkan Almanak pada tanaman terkunci). Masih berlabel Percobaan: kepemilikan akhir tetap disaksikan server game, jadi hasil bisa tertimpa saat sinkron — backup dulu dan edit saat game tertutup.
+- PvZ 2: editor data CDN baru. Dari pemilih berkas PvZ 2, masuk ke subfolder CDN (mis. CDN.13.6) dan buka PlantLevels, PlantMastery, atau PlantProperties untuk mengedit DATA GAME: biaya naik level + ambang buka + batas level tiap tanaman, kurva biaya mastery, dan statistik dasar tanaman (biaya matahari, Toughness/HP, waktu isi ulang). Setiap tanaman ditampilkan dengan nama gamenya + nomor id internalnya. Perhatian: editan data CDN tertimpa seluruhnya bila game menerima pembaruan data dari server (PushKey), dan berkas hasil edit belum teruji di perangkat — berkas asli selalu dicadangkan aplikasi sebelum ditulis. Damage tanaman tidak bisa diedit dari berkas ini karena di data game ia bukan angka tunggal.
+
+# Save Data Editor v1.69.0
+
+- Semua pemberitahuan (toast) sekarang tampil sebagai banner kaca melayang bergaya iOS di bagian bawah layar: tembus pandang tanpa blur, sudut membulat, muncul dan hilang dengan animasi halus, bisa digeser ke samping atau ke bawah untuk menghilangkan, dan hilang sendiri sesudah beberapa detik. Hanya satu banner yang tampil pada satu waktu — pemberitahuan baru langsung menggantikan yang sedang tampil, jadi pesan tidak lagi menumpuk berantakan.
+- Performa: daftar entri dan editor entri kini memakai daftar modern yang hanya menggambar baris yang terlihat di layar, jadi membuka entri yang sangat besar (misalnya data item PC Simulator) jauh lebih ringan dan tidak lagi nge-lag. Nilai yang kamu ketik tersimpan di data editor, bukan di tampilan, jadi menggulir jauh tidak akan menukar atau menghilangkan editmu. Grup besar tetap mulai tertutup seperti sebelumnya.
+- Pencarian di editor entri kini melompat langsung (teleport) ke hasil dan menaruhnya di tengah layar dengan sorotan; tombol hasil sebelumnya/berikutnya tetap ada.
+- Semua tombol di aplikasi kini bersudut agak membulat dengan satu gaya yang sama, termasuk tombol-tombol di dalam dialog.
+- Orang Susah Simulator: edit manual lewat entri sekarang bebas — nilai di luar rentang wajar game tidak lagi langsung ditolak. Saat menyimpan, aplikasi menampilkan peringatan kuat yang menyebut entri beserta rentang sahnya, dan kamu yang memutuskan tetap simpan atau batal. Berkas hasil edit bebas juga tetap bisa dibuka kembali di aplikasi. Nilai yang bukan angka tetap ditolak karena berkasnya akan rusak. Tombol-tombol sekali klik tetap mengikuti batas logika game seperti sebelumnya, dan pesan gagal simpan sekarang menyebut entri pertama yang bermasalah beserta rentang sahnya.
+- Orang Susah Simulator: tombol baru "Edit Info Player" di grup "UANG & PENGHASILAN" — mengedit HP, Energi, Nutrisi, Dehidrasi, Stamina, Total halal, Total haram, dan total curian satu-satu, masing-masing dengan keterangan rentang sahnya. Nilai tertulis saat kamu menekan Simpan File.
+
+# Save Data Editor v1.68.0
+
+- Perbaikan PvZ 2: operasi yang ditahan dari tombol SELESAIKAN kini benar-benar tersimpan saat kamu menekan Simpan. Sebelumnya, sesudah menahan penyelesaian level dan menekan Simpan, aplikasi menjawab "Tidak ada perubahan" dan tidak menulis apa pun — sekarang penyelesaian level tertulis dan cermin dunianya ikut disinkronkan seperti yang dijanjikan tombolnya. Bila memang tidak ada yang diubah, jawaban "Tidak ada perubahan" tetap sama seperti sebelumnya.
+- PvZ 2: tombol-tombol SELESAIKAN di grup "DUNIA & LEVEL" kini disembunyikan selama "Mode Edit Level" mati (sebelumnya hanya redup/tidak aktif), dan tampil lagi begitu toggle dinyalakan. Toggle dan teks penjelasnya tetap terlihat.
+- Perbaikan PvZ 2 (level tanaman): ternyata level tanaman tersimpan dengan hitungan mulai dari 0, jadi di versi sebelumnya angka level yang kamu setel bergeser satu (menyetel 10 sebenarnya menjadi 11). Sekarang angka yang tampil dan yang kamu setel adalah level sebenarnya (1–20).
+- PvZ 2: mata uang profil sekarang bisa diedit — Koin, Permata, Gauntlet, Mint, Bahan Bakar Penny, dan Perk — lewat entri masing-masing atau tombol "Semua Mata Uang" di grup "MATA UANG". Menyimpan berkas profil tetap menulis hasil yang sama ke ketiga berkas trio.
+- PvZ 2: paket biji per tanaman sekarang bisa diedit, dan ada tombol "Paket Cukup Level Maks" yang mengisi paket semua tanaman sampai cukup untuk level maksimum. Mastery tanaman juga bisa diedit (sampai 200) khusus untuk tanaman yang sudah level maksimum — untuk tanaman lain entri mastery-nya terkunci.
+- PvZ 2: ada tombol baru "Buka Semua Tanaman (Percobaan)" di grup "BUKA TANAMAN — PERCOBAAN": menambahkan semua tanaman yang sah ke profilmu mulai dari level 1 (tanaman yang sudah kamu miliki tidak berubah). Karena belum teruji penuh terhadap server game, tombol ini berlabel Percobaan dan menampilkan dialog peringatan dulu — backup berkas asli dan edit hanya saat game tertutup.
+- PvZ 2: jumlah powerup tidak lagi berlabel Percobaan (semantiknya sekarang terbukti). Peringatan umumnya tetap sama: game ini menyinkronkan progres ke server, jadi hasil edit bisa tertimpa atau dikembalikan saat sinkron berikutnya.
+
+
+# Save Data Editor v1.67.0
+
+- Game baru ke-23: Plants vs. Zombies 2. Save-nya ada di folder eksternal game (tanpa root) dan berkas-berkas profilnya bisa diedit: pp.dat / snapshot1.dat / snapshot2.dat (profil), local_profiles (progres dunia), dan global_save_data (kontainer unlock, hanya-lihat). Yang bisa diedit: penyelesaian level per dunia — ada grup "DUNIA & LEVEL" dengan toggle "Mode Edit Level" tersendiri (selama toggle mati, semua tombol level dan entri level tanaman terkunci), tombol selesaikan per dunia untuk 12 dunia plus tombol semua dunia; level tanaman yang kamu miliki (per tanaman lewat entri, atau semua sekaligus ke level 10); dan jumlah powerup (berlabel Percobaan). Menyimpan berkas profil menulis hasil yang sama ke ketiga berkas trio, dan menyimpan penyelesaian dunia ikut menyinkronkan cermin dunia di berkas profil. PERINGATAN: game ini menyinkronkan progres ke server — edit hanya saat game tertutup, backup berkas asli dulu, dan hasil edit bisa tertimpa atau dikembalikan server saat sinkron berikutnya. Beberapa hal memang tidak ada wadahnya di berkas lokal (saldo mata uang, membuka tanaman yang belum dimiliki, item premium), jadi tidak dibuatkan tombolnya.
+- Perbaikan: izin Akses Semua File kini bisa diberikan dari Settings (sebelumnya saklarnya nonaktif).
+- Scrollbar besar dari versi sebelumnya dibatalkan: di perangkat ternyata bilahnya tampil tetapi tidak bisa diseret, jadi semua daftar kembali memakai scrollbar bawaan seperti sebelumnya.
+
+
+# Save Data Editor v1.66.0
+
+- Game baru ke-22: Orang Susah Simulator. Save-nya ada di folder penyimpanan eksternal game (tanpa root) dan semua slot save .dat di folder itu bisa diedit. Yang bisa diedit: uang, catatan penghasilan halal/haram/copet, vital (HP/energi/lapar/hidrasi/stamina), semua utang (warteg, kelontong, SPBU, bengkel, HP, kontrakan), pinjol, kredit HP, item + kuantitasnya dari katalog game, batang rokok, kemenangan duel, dan preferensi. Tombol aksinya tertata di grup yang bisa dilipat per kategori (Uang & Penghasilan, Utang, Item, Status Polisi, Lainnya) dengan kisi kompak 2 kolom: Uang Maksimal, Vital Penuh, Nol-kan Semua Utang, Pinjol Lunas, Tambah Item, Batu Bacan +24 Jam (Percobaan), Bersihkan Status Polisi (Percobaan), dan Jagoan Wilayah. Ada juga berkas riwayat kematian (hanya-lihat) dan kwitansi bantuan (jumlahnya Percobaan). PERINGATAN: game ini menyinkronkan save ke cloud Google Play Games — edit hanya saat game tertutup, backup berkas asli dulu, dan hasil edit bisa tertimpa sesi bermain berikutnya. Beberapa hal memang tidak ada di game ini (level wanted, saldo haram terpisah, penghitung copetan), jadi tidak dibuatkan tombolnya.
+- Pemilih game (Pilih Game) kini punya kotak pencarian di bagian atas: ketik nama game atau nama paketnya dan daftar menyaring langsung; kosongkan lagi untuk melihat semua game. Bila tidak ada yang cocok tampil tulisan "Tidak ada game yang cocok". Urutan game, ikon, dan cara memilihnya tidak berubah.
+- Scrollbar besar ala MT Manager kini ada di semua tempat yang bisa di-scroll: bilah gulir tebal berwarna biru yang muncul saat menggulir dan bisa diseret untuk melompat jauh — di daftar entri, layar utama, editor entri, pemilih game dan dialog daftar lain, dialog peringatan panjang, daftar changelog, dan isi detail changelog. (Di Android lama di bawah versi 10, sebagian bilah tampil dengan gaya bawaan yang lebih tipis.)
+- Tombol aksi PC Simulator dirapikan: ketujuh tombolnya kini masuk satu grup yang bisa dilipat berjudul "PC SIMULATOR" (awalnya tertutup supaya layar tenang) dan tersusun sebagai kisi kompak 2 kolom — Tambah Item PC, PC Rakitan Utuh, Tambah PC Tambang, Tata Ulang Tambang, Rapikan Gaming, Perbaiki Komponen Rusak, Tata Warnet Bawah. Fungsi tiap tombol sama persis seperti sebelumnya.
+
+
+# Save Data Editor v1.65.0
+
+- Cooking Fever: grupnya kini punya tombol instan untuk Level Akun — satu-satunya hal di game ini yang memang terbukti bisa diedit. Di sub-grup "LEVEL AKUN — TOMBOL INSTAN" (bisa dilipat, kisi kompak 2 kolom) ada tombol Level +1, Level 10, Level 25, Level 50, dan Level 100 (Maks). Tombol hanya menahan nilai; hasil edit tertulis saat kamu menekan Simpan File, dengan dialog peringatan kuat yang sama seperti edit manual dan berkas pasangan slot yang ikut diperbarui. Tombol-tombol ini hanya muncul pada berkas save utama (0.save / 1.save). Batas level tetap 1–100. Field lain (koin, gems, bintang, skor) tetap tidak bisa diedit karena memang tidak tersimpan di berkas save di perangkat.
+
+
+# Save Data Editor v1.64.0
+
+- Dialog bertulisan panjang (peringatan, konfirmasi penting, dan info) kini tampil lebih nyaman: ada ikon aplikasi di sisi judul, teksnya bisa di-scroll (tombol selalu terlihat), dan alamat web (URL) di dalam teks bisa diklik. Isi pesan, judul, dan tombol-tombolnya sama persis seperti sebelumnya — hanya tampilannya yang berubah. Dialog pendek, dialog isian teks, dan dialog pilihan tidak berubah.
+- Dialog "folder game tidak ditemukan" kini punya tombol tambahan "Pasang dari Play Store" yang membuka halaman Play Store game tersebut, jadi game yang belum terpasang bisa langsung dipasang dari sana.
+
+
+# Save Data Editor v1.63.0
+
+- Bus Company Manager: tombol-tombol aksinya kini tertata rapi — masuk grup yang bisa dilipat (judul "BUS COMPANY MANAGER" ditekan untuk buka/tutup, awalnya terbuka) dan tersusun sebagai kisi kompak 2 kolom berisi tombol-tombol ramping, tidak lagi balok lebar penuh bertumpuk. Fungsi kedelapan tombolnya sama persis seperti sebelumnya.
+- Perilaku editor untuk game lain TIDAK berubah.
+
+- Game baru ke-21: Cooking Fever. Berkas save-nya (di folder Saves penyimpanan eksternal, tanpa root) kini dikenali dan diverifikasi keutuhannya persis seperti pemeriksaan game sendiri saat memuat — berkas yang segelnya tidak cocok ditolak. Setiap berkas punya pasangan slot; menyimpan menulis byte yang sama ke pasangannya, seperti perilaku game.
+- Editor Cooking Fever menampilkan jenis berkas, ukuran, status segel, dan jumlah blok lokasi. Satu field bisa diedit: "Level Akun" pada berkas save utama — PERINGATAN: level akun tersinkron ke server game; lompatan level yang besar bisa menandai akun, jadi naikkan sedikit demi sedikit dan backup dulu. Field progres, bintang, skor, dan saldo game ini terbukti tidak tersimpan di berkas perangkat (tersimpan di server game), jadi tidak ada tombol edit untuknya — editor tidak menulis field tebakan.
+- Grup tombol "Cooking Fever" bisa dilipat dan berisi tombol peringatan yang menjelaskan batas editor serta risiko sinkronisasi cloud game ini. Peringatan yang sama tampil setiap berkas Cooking Fever dibuka; edit hanya saat game tertutup.
+- Perilaku editor untuk 20 game sebelumnya tidak berubah.
+
+- Perbaikan Bus Company Manager: status berkas Bus kini tetap dikenali sesudah "Dekripsi Semua" (sebelumnya bisa hilang sehingga berkas diperlakukan sebagai berkas biasa).
+
+
+# Save Data Editor v1.62.0
+
+- Bus Company Manager: enam tombol baru — "Tambah Bus" (pilih model dari katalog game, termasuk bus termahal/terbaik), "Tambah Cabang", "Upgrade Semua Maksimal" (garasi + semua cabang sekali tekan, tidak perlu klik satu-satu), "Servis Semua Bus" (kondisi semua bus kembali penuh), "Auto-Set Semua Bus" (sopir + trayek untuk seluruh armada sekali tekan), dan "Lengkapi Semua Pool" (semua pool diisi sampai penuh lengkap dengan sopir dan trayek). Semua aksi mengikuti aturan game: harga dan biaya resmi dipotong dari cash dan tercatat di pembukuan, dan trayek tidak menumpuk selama masih ada trayek kosong. Hasil aksi tampil di editor dan tertulis saat Simpan File.
+- Perilaku editor untuk game lain TIDAK berubah.
+- Dialog Pilih Game: perbaikan deteksi game terpasang — game yang terpasang kini tampil dengan ikon asli dan nomor versinya (sebelumnya sebagian game bisa keliru tampil sebagai "Tidak terpasang" dengan ikon generik).
+
+- Dialog Pilih Game: game yang ikonnya tidak terbaca dari perangkat kini mengambil ikon aslinya otomatis dari internet (berdasarkan nama paket), lalu menyimpannya di perangkat untuk pemakaian berikutnya — tidak diambil ulang selama simpanan ikonnya masih sehat. Game yang terpasang tetap memakai ikon dari perangkat seperti sebelumnya; pengambilan berjalan di latar sesudah dialog tampil, dan bila gagal (mis. offline) ikon cadangan tampil seperti sebelumnya tanpa pesan kesalahan.
+- Perilaku editor untuk semua game TIDAK berubah.
+
+- Subway Surfers: pemilih "Pasang Lencana" kini menampilkan nama lencana Bahasa Indonesia seperti tampilan di dalam game (nama di depan, id tetap terlihat dalam kurung). Nilai yang ditulis ke berkas tidak berubah. Label slot lencana di daftar entri ikut menampilkan nama. Pemilih lain (karakter, board, potret, frame) tetap menampilkan id seperti sebelumnya.
+- Perilaku editor untuk game lain TIDAK berubah.
+
+- Scrollbar cepat yang bisa ditarik kini ada di daftar-daftar panjang aplikasi (daftar entri, Pilih Game, penjelajah folder game, pemilih item/karakter/lencana, daftar Changelog, dan lainnya) — seret thumb di sisi kanan daftar untuk melompat jauh, seperti di MT Manager.
+- Sesudah menyimpan berkas yang dibuka dari folder game (Pilih Game), daftar berkas game yang sama tampil lagi bila masih ada berkas lain di folder itu — bisa langsung lanjut mengedit berkas berikutnya (misalnya berkas model Subway Surfers yang lain) tanpa mengulang dari awal. Tombol "Berkas Lain (Game Ini)" juga tersedia selama berkas terbuka.
+- Posisi scroll daftar kini diingat selama aplikasi berjalan: daftar yang dibuka lagi kembali ke posisi terakhirnya, bukan mulai dari atas.
+- Game dengan satu berkas save dan berkas yang dibuka lewat pemilih file perilakunya tidak berubah.
+
+- Cek Update kini aktif: aplikasi memeriksa versi baru secara daring. Bila ada versi lebih baru, muncul pop-up berisi versi dan catatan rilisnya, dengan tombol "Unduh & Pasang" — unduhan dan pemasangan berjalan di dalam aplikasi, tanpa browser. Pemeriksaan berjalan senyap saat aplikasi dibuka; cek manual bisa dari tombol Cek Update di layar utama atau dari layar Changelog.
+- Info update diperiksa keabsahannya sebelum dipercaya: data yang rusak atau tidak lengkap tidak pernah ditawarkan sebagai update.
+- Perilaku editor untuk 20 game yang didukung TIDAK berubah.
+
+# Save Data Editor v1.61.0
+
+- Game ke-20: Bus Company Manager. Save-nya berkas JSON polos di folder eksternal game (tanpa root) — entri Cash (Rp), Reputasi, Level Garasi, Nama Perusahaan, Menit Waktu Game, dan Modal Awal, plus tombol "Cash Maksimal" dan "Reputasi Maksimal". Penulisan hanya mengganti nilai yang diedit; isi lain berkas dipertahankan persis seperti aslinya.
+- Perilaku editor untuk 19 game sebelumnya TIDAK berubah.
+
+# Save Data Editor v1.60.0
+
+- Pengerasan keamanan
+  (menindaklanjuti
+  audit black-box
+  ronde 3): daftar
+  nama berkas save
+  keluarga Tahu,
+  penanda format
+  Servis Jaya, dan
+  teks daftar format
+  yang didukung kini
+  tersimpan di
+  pustaka pengaman —
+  tidak lagi terbaca
+  sebagai teks polos
+  di dalam aplikasi.
+  Perilaku editor
+  TIDAK berubah:
+  semua game dan
+  fungsi edit sama
+  persis seperti
+  sebelumnya.
+
+# Save Data Editor v1.59.0
+
+- Pengerasan keamanan:
+  nama kelas aplikasi
+  kini diobfuscate dan
+  bagian yang tidak
+  terpakai dipangkas,
+  sehingga isi APK
+  tidak lagi bisa
+  dibaca langsung.
+  Perilaku editor
+  TIDAK berubah: semua
+  game dan fungsi edit
+  sama persis seperti
+  sebelumnya.
+
+# Save Data Editor v1.58.0
+
+- Pengerasan keamanan
+  (menindaklanjuti
+  audit black-box
+  atas APK v1.56.0):
+  tiga perbaikan
+  tanpa perubahan
+  perilaku editor.
+
+- Jalur muat pustaka
+  alternatif di
+  jembatan pengaman
+  dihapus — pustaka
+  kini hanya dimuat
+  dengan nama baku.
+  Jembatan aplikasi,
+  tabel kunci, dan
+  seluruh jalur
+  buka/kunci TIDAK
+  berubah perilakunya
+  (gerbang paritas
+  byte-identik).
+
+- Catatan rilis yang
+  tampil di dalam
+  aplikasi (file ini)
+  mulai rilis ini
+  DISINGKAT dari
+  rincian teknis
+  internal: kalimat
+  yang memaparkan
+  mekanisme
+  pengamanan save
+  tidak lagi ditulis
+  di sini. Catatan
+  rilis lengkap tetap
+  ada di halaman
+  rilis GitHub —
+  keduanya sengaja
+  berbeda mulai
+  sekarang.
+
+- Nilai kunci
+  keluarga Tahu Bulat
+  / Food Truck /
+  Pocong tidak lagi
+  tersimpan utuh di
+  dalam pustaka: kini
+  tersimpan terpecah
+  dan dirakit hanya
+  di memori saat
+  dipakai. Nama
+  berkas .own tetap
+  ada (itu nama file
+  game, bukan kunci).
+  Paritas terbukti:
+  keluaran buka/kunci
+  untuk semua nama
+  berkas keluarga
+  Tahu byte-identik
+  dengan versi
+  sebelumnya, dan
+  tidak ada satu pun
+  nilai kunci yang
+  bisa ditemukan lagi
+  sebagai urutan byte
+  utuh di pustaka
+  baru.
+
+- Yang TIDAK
+  dikerjakan di rilis
+  ini (tetap tercatat
+  sebagai sisa
+  risiko): pengacakan
+  nama kelas
+  aplikasi,
+  pemeriksaan
+  integritas pustaka
+  saat muat, dan
+  pengacakan string
+  bawaan aplikasi —
+  ketiganya pekerjaan
+  rilis terpisah.
+
+# Save Data Editor v1.57.0
+
+- Keamanan: tabel
+  data bawaan
+  aplikasi kini
+  disimpan dalam
+  bentuk teracak dan
+  tidak lagi tampil
+  sebagai teks biasa
+  di dalam aplikasi.
+  Perilaku editor
+  TIDAK berubah:
+  semua tabel tampil
+  dan bekerja sama
+  persis seperti
+  sebelumnya.
+
+# Save Data Editor v1.56.0
+
+- PERBAIKAN Subway
+  Surfers: di v1.54.0
+  SEMUA berkas Subway
+  gagal disimpan
+  (toast "Encrypt
+  gagal") — jalur
+  penyimpanan untuk
+  berkas model Subway
+  belum tertangani di
+  layar utama
+  sehingga simpan
+  selalu gagal.
+  Editor Subway-nya
+  sendiri sudah benar
+  sejak awal.
+
+- Cabang simpan Subway
+  ditambahkan: hasil
+  rakit SubwaySave
+  adalah berkas final
+  terbungkus; sebelum
+  ditulis, berkas
+  di-parse ulang
+  secara ketat dan
+  penulisan DITOLAK
+  bila tidak valid.
+
+- Rantai parse-ulang
+  baseline sesudah
+  simpan juga tidak
+  punya cabang Subway
+  (cacat sekelas):
+  baseline di memori
+  tidak diperbarui
+  sesudah simpan
+  berhasil, jadi
+  entri yang tampil
+  basi dan Simpan
+  kedua tanpa membuka
+  ulang berkas
+  mengulang edit pada
+  dokumen lama.
+  Cabang parse-ulang
+  Subway ditambahkan
+  juga — baseline
+  kini diperbarui
+  dari berkas yang
+  baru tersimpan.
+
+- Tidak ada perubahan
+  fitur lain.
+
+# Save Data Editor v1.55.0
+
+- Hybrid Animals:
+  editor diperdalam
+  mengikuti audit
+  format (folder
+  General + resep
+  companion + katalog
+  game).
+
+- Gems: berkas
+  general_ di folder
+  General kini punya
+  tombol "Atur Gems".
+  GEMS disimpan game
+  sebagai int16 —
+  nilai sah 0..32767;
+  nilai di atas itu
+  DITOLAK karena akan
+  dibaca game sebagai
+  angka negatif.
+
+- Level pemain:
+  tombol "Atur Level
+  Pemain" di berkas
+  general. JUJUR: HP
+  pemain tidak
+  disimpan di save —
+  game menurunkan HP
+  maks dari level, jadi
+  ini satu-satunya
+  jalur "nyawa" dari
+  save; tidak ada edit
+  HP langsung.
+
+- Wujud pemain:
+  tombol "Ganti Wujud
+  Pemain (Parent)"
+  memilih parent0 /
+  parent1 dari katalog
+  127 spesies (57
+  Default + 70
+  Premium).
+
+- Companion: tombol
+  "+ Tambah Companion"
+  menambahkan hewan
+  pendamping (spesies
+  dari katalog yang
+  sama) ke berkas
+  active_companions —
+  ditahan bila berkas
+  itu yang dibuka,
+  atau ditulis
+  langsung (dengan
+  backup) dari berkas
+  slot lain.
+
+- Perks: tombol
+  "Pasang Perk ke
+  Slot" di berkas
+  perks mengatur
+  level perk (33 perk
+  katalog) + slot
+  A / B.
+
+- Bangunan
+  (PERCOBAAN): tombol
+  "+ Tambah Bangunan
+  (Percobaan)" di
+  berkas ClumpedChunks
+  menyisipkan rumah /
+  struktur katalog
+  vendor sebagai objek
+  chunk. Resepnya
+  INDIKASI KUAT dari
+  objek asli dan
+  BELUM diuji muat di
+  game.
+
+- Kunci penghitung id
+  (bandit_camp_id_
+  iterator, unique_id_
+  iterator_new,
+  n_recycled_unique_
+  ids, recycled_
+  unique_id_*) kini
+  TERKUNCI hanya-lihat
+  dan ditolak juga di
+  tingkat build —
+  mengubahnya merusak
+  save (tabrakan id
+  permanen).
+  PLAYER_ALIVE juga
+  hanya-lihat.
+
+- Yang SENGAJA tidak
+  dibuat: edit HP
+  langsung (field-nya
+  tidak ada), tombol
+  Dev Mode (jalur
+  aktivasinya tidak
+  terbukti), dan editor
+  arsip cloud (format
+  rekonstruksi tanpa
+  sampel asli).
+
+# Save Data Editor v1.54.0
+
+- Game BARU ke-19:
+  Subway Surfers. Profil
+  game ini folder berisi
+  satu berkas per model
+  di penyimpanan
+  eksternal (tanpa
+  root) — buka lewat
+  "Pilih Game (Root)"
+  atau "Buka File Save",
+  satu berkas model
+  dalam satu waktu.
+
+- Dompet (wallet.json):
+  Coins, Keys,
+  Hoverboards,
+  HeadStarts, Score
+  Boosters, EventCoins,
+  GoldenKeys, dan token
+  event bisa diedit
+  sebagai entri angka.
+  Nilai yang tersimpan
+  negatif (wrap int32)
+  ditampilkan apa
+  adanya sesuai data.
+
+- Highscore
+  (user_stats.json)
+  bisa diedit; level
+  powerup (upgrades.json)
+  juga.
+
+- Karakter dan board:
+  tombol "Buka Semua"
+  menambahkan semua id
+  yang dikenal (id
+  profil asli + nama
+  aset game) dan tombol
+  "Pilih Aktif" mengganti
+  yang sedang dipakai.
+  PERINGATAN: id yang
+  tidak dikenal game
+  bisa DIBUANG patcher
+  game saat save dimuat.
+
+- Kosmetik profil
+  (permintaan khusus):
+  potret, frame, dan
+  background bisa dibuka
+  + dipilih yang aktif;
+  lencana bisa dipasang
+  ke 4 slot profil dari
+  daftar pencapaian di
+  achievements.json.
+
+- JUJUR soal risiko:
+  model profil game ini
+  DISINKRONKAN ke cloud
+  SYBO — edit bisa
+  ditimpa salinan
+  server, dompet
+  dinormalkan
+  WalletSanitizer saat
+  muat, dan skor
+  terlihat server.
+  Dialog peringatan
+  tampil setiap kali
+  menyimpan berkas
+  Subway yang diedit.
+  Berkas identitas dan
+  sinkronisasi
+  (identity, cloud_sync,
+  data_consent, folder
+  tower) TIDAK disentuh
+  aplikasi sama sekali.
+
+- Perbaikan tampilan
+  SimCity (janji dari
+  protes 2 Des 21:45):
+  grup tombol SimCity
+  (Item & Gudang, Kota,
+  Perang & Pas,
+  Percobaan) sekarang
+  BISA DILIPAT — tekan
+  judul grup berpenanda
+  ▸/▾ untuk membuka
+  atau menutup isinya;
+  awalnya hanya grup
+  pertama yang terbuka,
+  tiga grup lain
+  tertutup. Tombol di
+  dalam grup juga lebih
+  ramping. Perilaku
+  tiap tombol tidak
+  berubah.
+
+# Save Data Editor v1.53.0
+
+- PC Simulator: tombol
+  baru "Perbaiki Semua
+  Komponen Rusak" — di
+  dalam game komponen
+  damaged TIDAK bisa
+  diperbaiki (hanya bisa
+  diganti baru); tombol
+  ini menulis ulang
+  status sehatnya di
+  save: damaged dimatikan
+  dan health storage
+  dikembalikan ke 100.
+  Dialog menyebut jumlah
+  komponen yang
+  diperbaiki; bila tidak
+  ada yang rusak, tidak
+  ada perubahan.
+
+- PC Simulator: tombol
+  baru "Tata Warnet
+  Lantai Bawah" — memasang
+  warnet 9 meja / 18
+  stasiun di zona barat
+  lantai bawah (tiap
+  stasiun: PC rakitan
+  ATX lengkap berisi OS
+  + monitor + keyboard,
+  motherboard tersambung
+  ke monitornya). PC
+  gaming strip selatan
+  dan mezzanine tidak
+  disentuh; bila set
+  warnet sudah ada,
+  tombol ini menawarkan
+  bangun ulang set itu
+  saja; bila area
+  terhalang barangmu,
+  pemasangan dibatalkan
+  dan dilaporkan.
+
+- JUJUR soal dua hal
+  yang TIDAK bisa dari
+  save: PC tidak bisa
+  dibuat menyala otomatis
+  (menyalakan PC murni
+  aksi tombol power di
+  game — tidak ada status
+  daya yang tersimpan),
+  dan mode BTC EZ Mining
+  tidak bisa diprasetel
+  karena game memaksa
+  mode tunai setiap
+  aplikasinya dibuka.
+  Yang disiapkan editor
+  adalah PC terakit siap
+  satu klik: nyalakan,
+  buka EZ Mining, klik
+  tombol BTC-nya.
+
+# Save Data Editor v1.52.0
+
+- SimCity: tombol-tombol
+  wadah SimCity DITATA ULANG
+  bergrup berlabel: "Item &
+  Gudang", "Kota", "Perang &
+  Pas", dan "Percobaan" —
+  fungsi tiap tombol sama
+  seperti sebelumnya, hanya
+  susunannya yang rapi.
+
+- SimCity: tombol PERCOBAAN
+  baru di grup Percobaan —
+  "Tag FraudUser →
+  NonFraudUser (Percobaan)".
+  Tombol ini menulis ulang
+  tag segmentasi di berkas
+  save lokal (doc15) dan
+  dilengkapi peringatan
+  terkuat dua kali (saat
+  tombol ditekan dan saat
+  menyimpan). JUJUR: tag itu
+  cache klasifikasi yang
+  diberikan SERVER — edit
+  ini hanya kosmetik lokal,
+  kemungkinan besar ditimpa
+  server saat sinkron, dan
+  BUKAN penghapus flag /
+  bukan pencabut status
+  FraudUser di server.
+
+# Save Data Editor v1.51.0
+
+- PC Simulator: perbaikan
+  "Rapikan Area Gaming" —
+  PC di lantai terangkat
+  (mezzanine) TIDAK lagi
+  dipindah ke deretan: di
+  sana casing bertumpu
+  tidak penuh dan jatuh
+  saat game memuat
+  (terbukti dari uji
+  in-game v1.49.0). PC
+  seperti itu kini hanya
+  dipasangi komponen di
+  tempatnya. Ditambah uji
+  tumpuan: penempatan yang
+  jejaknya keluar dari
+  bentangan asal klaster
+  dibatalkan.
+
+- PC Simulator: "Tata Ulang
+  Area Tambang" kini juga
+  membuang entri yatim di
+  lantai atas — monitor/
+  SSD sisa buatan aplikasi
+  yang tidak tersambung ke
+  rig mana pun (jumlahnya
+  disebut di dialog bila
+  ada).
+
+- PC Simulator: celah kecil
+  antar-tingkat tumpukan
+  rig (0,015 per tingkat)
+  dan jarak deretan
+  rapikan sedikit
+  diperlebar, supaya
+  fisika game tidak perlu
+  menggeser susunan saat
+  memuat.
+
+# Save Data Editor v1.50.0
+
+- Semua kunci save +
+  metode
+  pengamanannya yang
+  tadinya tertulis di
+  kode aplikasi kini
+  PINDAH ke dalam
+  pustaka native yang
+  ter-strip. Kode
+  aplikasi tidak lagi
+  memuat satu pun
+  nilai kunci. Ini
+  menaikkan biaya
+  pembedahan APK
+  secara nyata, walau
+  bukan jaminan
+  mutlak.
+
+- Tabel data besar
+  ikut pindah ke
+  pustaka yang sama —
+  dua berkas aset
+  hilang dari APK.
+
+- Tidak ada perubahan cara
+  pakai: semua game, tombol,
+  dan alur edit sama seperti
+  v1.49.0.
+
+# Save Data Editor v1.49.0
+
+- PC Simulator: "+ Tambah PC
+  Tambang" sekarang MEMENUHI
+  seluruh platform atas dalam
+  satu ketuk: 48 rig tambang
+  bertumpuk (12 tumpukan x 4
+  tingkat) dan SETIAP rig —
+  termasuk tingkat atas —
+  tersambung ke monitornya
+  sendiri di meja kendali
+  (12 meja, 4 monitor per
+  meja). "Tata Ulang Area
+  Tambang" kini memasang
+  pertanian penuh dari nol
+  (876 item).
+
+- PC Simulator: tombol baru
+  "Rapikan Area Gaming" —
+  PC-PC gaming milikmu di
+  luar area tambang ditata
+  jadi deretan rapi sejajar
+  di lantainya sendiri, dan
+  komponen yang terlepas/
+  berhamburan DIPASANG
+  OTOMATIS ke slot kosong
+  yang cocok di PC area itu
+  (casing miring diluruskan
+  bersama seluruh isinya).
+  Jumlah PC + komponen yang
+  akan dipasang ditampilkan
+  dulu di dialog.
+
+# Save Data Editor v1.47.0
+
+- PC Simulator: "+ Tambah PC
+  Tambang" kini menata rig
+  BERTUMPUK seperti rak tambang
+  sungguhan di ruangan besar
+  lantai atas (maksimal 4
+  tingkat per tumpukan, 16
+  tumpukan, 64 rig). Rig dasar
+  tiap tumpukan dilengkapi
+  meja kendali + monitor +
+  keyboard di depannya —
+  monitor tersambung ke rig
+  dasar; tingkat di atasnya
+  tanpa monitor (headless).
+  Ketukan rig dasar menambah
+  19-20 item, ketukan tingkat
+  atas 17 item.
+
+- PC Simulator: tombol baru
+  "Tata Ulang Area Tambang" —
+  membuang semua entri yang
+  ada di area platform besar
+  lantai atas (jumlahnya
+  ditampilkan dulu di dialog
+  peringatan), lalu memasang
+  susunan pertama dari petak
+  pertama. Entri di luar area
+  atas tidak disentuh.
+
+# Save Data Editor v1.46.0
+
+- PC Simulator: tombol baru
+  "+ Tambah PC Tambang" — satu
+  ketuk menaruh 1 rig tambang
+  utuh (17 item) di ruangan
+  besar lantai atas: frame
+  Miner + motherboard Mini_ITX
+  + CPU i7-14700K + Cooler +
+  RAM 8GB x2 + RTX 3080 Ti x8
+  + PSU 2kW x2 + SSD 512GB
+  yang sudah berisi OS dan
+  app EZ Mining, tiap komponen
+  tepat di posisi slotnya.
+  Ketukan berikutnya
+  melanjutkan deretan di
+  sebelahnya (maksimal 24
+  rig). Hanya untuk save
+  rumah dua lantai (room 3).
+  Di dalam game: nyalakan
+  PC-nya, buka EZ Mining,
+  dan tambang berjalan
+  (mode BTC atau tunai).
+
+# Save Data Editor v1.45.1
+
+- Perbaikan katalog: "Pilih Game
+  (Root)" untuk Epic Conquest 2 kini
+  membuka folder offline-saves di
+  penyimpanan eksternal (Android/data/
+  com.GacoGames.EC2/files/offline-saves)
+  — tempat jurnal save yang benar sejak
+  v1.45.0 — dan hanya menampilkan
+  berkas jurnal utama (.json); berkas
+  cadangan .json.bak tidak ditampilkan.
+  Di v1.45.0 entri katalog ini masih
+  menunjuk folder shared_prefs
+  (PlayerPrefs), padahal edit lewat
+  lapis itu terbukti ditimpa balik oleh
+  game. Membuka file PlayerPrefs secara
+  manual lewat "Buka File Save" tidak
+  berubah.
+
+# Save Data Editor v1.45.0
+
+- EC2 (Epic Conquest 2): editor kini
+  mendukung lapis berkas yang BENAR —
+  jurnal profil offline di folder
+  offline-saves (penyimpanan eksternal:
+  Android/data/com.GacoGames.EC2/files/
+  offline-saves). Terbukti dari save
+  asli: game v3.2.1 memuat state dari
+  jurnal ini, sedangkan PlayerPrefs
+  hanya snapshot yang ditulis ulang
+  game — karena itu edit EC2 lewat
+  playerprefs di v1.44.0 ditimpa balik
+  oleh game. Wadah tombol baru "EC2 —
+  BERKAS OFFLINE (offline-saves)"
+  muncul saat berkas jurnal dibuka.
+
+- Emas & Ruby (Percobaan), Stat Hero
+  (Percobaan), dan Tambah Item
+  (Percobaan, termasuk item eksklusif)
+  kini bekerja di bundel state Latest
+  jurnal — satu-satunya sumber dompet,
+  hero, dan inventaris di lapis ini.
+  Katalog item yang sama (570 item).
+
+- Kejujuran format:
+  jurnal berupa JSON
+  polos dengan
+  pemeriksaan
+  integritas yang
+  selalu diverifikasi
+  aplikasi sebelum
+  membuka.
+  Pemeriksaan itu
+  dihitung ulang
+  mengikuti persis
+  cara game, dan
+  aplikasi
+  memverifikasi
+  dirinya terhadap
+  berkas pengguna
+  sebelum mengizinkan
+  edit (gagal
+  verifikasi =
+  hanya-lihat).
+
+- Baseline (snapshot cloud terakhir)
+  dan berkas .bak tidak disentuh;
+  yang diedit hanya state Latest.
+  EC2_SUS (pelacak anti-cheat) tidak
+  pernah disentuh editor. Ruby tetap
+  melewati PERINGATAN KERAS: buku
+  besar pristine ada di server dan
+  tidak bisa disamakan dari editor.
+
+- Editor EC2 playerprefs (v1.44.0)
+  tetap ada, tetapi anggap jalur
+  jurnal sebagai jalur utama EC2 —
+  edit playerprefs bisa ditimpa game
+  dari jurnalnya.
+
+# Save Data Editor v1.44.0
+
+- EC2 (Epic Conquest 2) naik kelas: editor
+  terstruktur baru di atas format
+  PlayerPrefs v3.2.1 yang sudah terbukti
+  byte-identik pada save asli. Wadah
+  tombol "EC2 - EPIC CONQUEST 2" muncul
+  saat file playerprefs EC2 dibuka.
+
+- Emas & Ruby (Percobaan): dialog angka
+  untuk gold dan ruby, ditulis ke profil
+  dan cermin cloud lokalnya sekaligus.
+  Ruby melewati PERINGATAN KERAS dulu:
+  ruby dijaga buku besar server
+  (pristine) yang tidak ada di file
+  lokal dan tidak bisa disamakan dari
+  editor - risiko sinkron ditanggung
+  pengguna.
+
+- Stat Hero (Percobaan): edit LEVEL,
+  EXP, STR, INT, DEX, AGI, VIT per hero
+  (data hero + cermin cloud). Damage
+  adalah turunan atribut + equipment,
+  jadi menaikkan STR/INT menaikkan
+  damage.
+
+- Tambah Item (Percobaan): pemilih dari
+  katalog 570 item hasil ekstrak aset
+  game (equipment, material, consumable,
+  item kunci, rune), bisa dicari.
+  Item eksklusif event (kostum, Abyssal,
+  spooky) dicatat ke eventExclusiveItems
+  dan ditambahkan instansnya sekaligus,
+  di balik dialog percobaan.
+
+- Premium EC2 TIDAK didukung: status
+  premium terikat verifikasi pembelian
+  di server (PlayFab), bukan data yang
+  bisa diberikan dari edit file lokal.
+
+# Save Data Editor v1.43.0
+
+- Ikon aplikasi BARU: disket 3D emas
+  mengkilap dengan lencana centang
+  hijau, menggantikan ikon bawaan
+  lama di launcher dan ikon bulat
+  pada semua kerapatan layar. Tidak
+  ada perubahan fitur pada rilis
+  ini - murni tampilan ikon.
+
+# Save Data Editor v1.42.0
+
+- OTR 2 dipermudah: entri saldo mata uang
+  kini bernama jelas dan berkelompok di
+  atas daftar (grup Mata Uang & Material)
+  — Coins, Iron (Material), Plastic
+  (Material), Gold (Material), Copper
+  (Material), Platinum, Microchip
+  (Material). Pemetaan nama TERBUKTI dari
+  layar Shop (Coins 7.500 dan Platinum 10
+  cocok persis ke save). Slot 9 tampil
+  sebagai Respect Point (indikasi — nama
+  dari enum game, belum terverifikasi
+  layar); slot 1/8/10 tetap generik
+  "belum teridentifikasi".
+
+- OTR 2: tombol baru "Semua Mata Uang &
+  Material Maksimal" — menahan Coins,
+  Platinum, dan semua material ke 999.999
+  sekaligus (tertulis saat Simpan File).
+  Respect Point dan slot tak dikenal
+  tidak ikut diubah. Ada juga tombol
+  "Platinum Maksimal" tersendiri.
+
+- OTR 2: tombol "Buka Semua Kendaraan
+  (Percobaan)" — menahan field progres
+  (f2) kendaraan yang masih 0 ke 93,
+  pola kendaraan paling terprogres di
+  save. Arti f2 (bitmask progres) masih
+  INDIKASI dan hasil di dalam game belum
+  teruji — dialognya menyatakan itu apa
+  adanya sebelum kamu menahan.
+
+# Save Data Editor v1.41.0
+
+- Game baru ke-18:
+  Hill Climb Racing 2
+  (com.fingersoft.hcr2)
+  — save utama
+  gamestatus.bin di
+  folder files game
+  kini bisa dibuka
+  dari Pilih Game
+  (Root) maupun
+  pemilih file.
+  Formatnya
+  terpecahkan penuh
+  dan terverifikasi
+  pada save asli:
+  file tanpa edit
+  yang disimpan ulang
+  byte-identik dengan
+  berkas game.
+
+- HCR2: entri Koin dan Gem memakai NILAI
+  TAMPIL (yang kamu lihat di game) — di
+  file keduanya tersimpan sebagai tampil
+  + 1 (indikasi kuat dari pencocokan layar:
+  koin 1073 <-> 1072, gem 61 <-> 60).
+
+- HCR2: entri Nama Profil dan Negara, level
+  part per kendaraan (dua subfield level
+  tiap part), dan jumlah inventaris part
+  tuning per id (flag + cap waktu
+  perolehan di record yang sama tidak
+  disentuh).
+
+- HCR2: editor generik skalar — semua
+  skalar top-level lain yang ditemukan di
+  save bisa diedit bebas (yang belum
+  teridentifikasi berlabel jujur begitu).
+  f5 ditampilkan hanya-lihat berlabel
+  "BUKAN mata uang" (dugaan penghitung
+  jarak seumur akun); cap waktu hanya
+  lihat.
+
+- HCR2: UUID profil dan FSID akun bisa
+  diedit (perintah Kas, risiko diterima)
+  dengan dialog peringatan terkuat sebelum
+  menyimpan — identitas adalah kunci data
+  cloud Fingersoft; mengubahnya bisa
+  membuat save tak dikenali / profil
+  terlepas dari akun cloud. Setiap
+  penyimpanan save HCR2 yang diedit juga
+  memicu dialog peringatan umum: save
+  diunggah ke cloud Fingersoft dan flag
+  akun murni server-side.
+
+- HCR2: zona data
+  tertentu di dalam
+  save yang diduga
+  berkaitan dengan
+  integritas TIDAK
+  ditampilkan di
+  editor sama sekali
+  dan tidak bisa
+  disentuh — sampai
+  terbukti bukan
+  bagian integritas,
+  zona itu larangan
+  keras.
+
+# Save Data Editor v1.40.0
+
+- SimCity: entri baru "Poin Kontes Wali Kota"
+  — skor CoM tersimpan di 3 salinan lokal
+  yang selalu sama (doc12 f69.3 + f81,
+  doc13 f17) dan ketiganya ditulis
+  sekaligus. Peringatan risiko sebelum
+  menyimpan: papan peringkat CoM berasal
+  dari server, belum terbukti skor tampil
+  dibaca dari salinan lokal ini.
+
+- SimCity: entri baru "Poin Perang" —
+  hanya poin kumulatif doc12 f96.46 yang
+  ditulis; peringkat + ambang berikutnya
+  dipelihara game sendiri dari poin itu.
+  Peringatan risiko sinkronisasi server
+  perang sebelum menyimpan.
+
+- SimCity: tombol "Energi Perang Penuh" —
+  energi sesi perang yang sedang berjalan
+  diisi sampai maksimumnya; tanpa sesi
+  perang aktif tombol membuka penjelasan.
+
+- SimCity: tombol "Pas Vu Maksimal
+  (Percobaan)" — PERCOBAAN (indikasi):
+  kerusakan semua record monster di-set
+  9999 karena progres Pas Vu diduga
+  diturunkan game dari situ; periksa
+  hasilnya di layar Pas Vu. Premium Pas
+  Vu tidak bisa dibuka dari save (tidak
+  ada kandidat lokal — transaksi server).
+
+- SimCity: Editor Tata Letak format v2 —
+  segmen jalan sekarang bisa dipindah di
+  editor dan lewat ekspor/impor JSON v2
+  (Ibu Kota + Region); segmen pintu masuk
+  terkunci. Berkas tata letak v1 tetap
+  diterima dan tidak mengubah jalan.
+
+- SimCity: tombol "Semua Jalan Maksimal"
+  — semua segmen jalan biasa (Road1–
+  Road6) di Ibu Kota + Region dinaikkan
+  ke Road7; jalan tol tidak diubah.
+  Risiko: Road7 resmi terbuka di level
+  akun 37 — game bisa menurunkannya lagi
+  saat memuat/sinkron.
+
+- SimCity: tambah bangunan apa pun di
+  Editor Tata Letak — pilih tipe dari
+  katalog kota (bangunan diklon dari
+  contoh sejenis), tentukan posisi; id
+  instans baru otomatis mengikuti
+  penghitung kota.
+
+- SimCity: tombol "Cadangan Kota" —
+  cadangkan 0.pb saat ini (+ appdata.i3d
+  bila terjangkau dari folder yang sama)
+  ke cadangan bertanda waktu, dan
+  pulihkan cadangan mana pun dari daftar
+  yang sama.
+
+# Save Data Editor v1.39.0
+
+- Homescapes (HC): entri baru "Level HC
+  (level tampil)" di paling atas daftar
+  entri SaveGame.db — isi level tampil yang
+  diinginkan (naik atau turun); aplikasi
+  menyetel level selesai + cermin level
+  terakhir + entri riwayat sesi yang lebih
+  tinggi sekaligus secara konsisten (resep
+  hasil audit rollback), dan trio file
+  .db/.bak/.buf tersinkron seperti biasa.
+  Entri level mentah yang lama sekarang
+  hanya-lihat supaya tidak diedit lepas
+  dari pasangannya.
+
+- Penjaga bintang: target yang membuat
+  saldo bintang turunan negatif (level
+  selesai di bawah jumlah tugas renovasi
+  yang sudah selesai) ditolak dengan
+  penjelasan.
+
+- Peringatan risiko sebelum menyimpan
+  perubahan level: game mencatat perubahan
+  besar di record anti-cheat-nya sendiri
+  dan save diunggah ke server tiap sesi —
+  lompatan level terbukti memicu
+  pembatasan partisipasi. Record
+  anti-cheat TIDAK pernah disentuh
+  aplikasi.
+
+# Save Data Editor v1.38.0
+
+- SimCity: entri baru yang bisa diedit —
+  "Neo Simoleons" (dokumen state permainan
+  f76: saldo yang muncul di save tepat saat
+  ekonomi Omega aktif; silakan cocokkan
+  dengan panel NeoBank di game), "Nama
+  Kota", dan "Bio" pemain.
+
+- Tombol "Gudang Omega Maksimal": bangunan
+  Future Storage dinaikkan ke tier L47
+  (kapasitas Gudang Omega 245 — maksimum
+  menurut definisi game) dan 10 item Omega
+  di-set tepat 999. Kapasitas Omega adalah
+  turunan tier bangunan, jadi yang diubah
+  bangunannya, bukan angka kapasitasnya.
+  Bila bangunannya belum ada, item Omega
+  tetap disuntik dan ada dialog
+  penjelasannya; tombol terkunci bila
+  sudah L47.
+
+- Editor Tata Letak Kota sekarang bisa
+  memilih target "Ibu Kota / Region":
+  dokumen kota region (Limestone Cliffs)
+  diedit dengan mesin yang sama — pindah
+  bangunan, ekspor, dan impor JSON per
+  kota; berkas ekspor membawa penanda
+  targetnya supaya tidak tertukar.
+
+- Tombol "Token Musiman": dialog yang
+  mendaftar semua penghitung bernama di
+  file (Token Cahaya, Poin Pas Wali Kota,
+  dan penghitung musim apa pun yang
+  ditemukan) untuk diedit nilainya —
+  token musim depan langsung bisa diedit
+  tanpa menunggu pembaruan aplikasi.
+
+- Templat "Sultan Penuh" diperluas: Neo
+  Simoleons 999.999.999, item Omega 999,
+  dan Gudang Omega L47 (bila bangunannya
+  ada).
+
+- Entri "ID Akun SimCity": ID pemain bisa
+  diedit — ditulis ulang secara konsisten
+  di framing file dan semua posisi
+  strukturalnya di dokumen. BERISIKO:
+  mengubah ID bisa membuat save tidak
+  dikenali akun/server, ditolak, atau
+  ditimpa; aplikasi menampilkan dialog
+  peringatan setiap kali ID diubah dan
+  risiko ditanggung pengguna.
+
+# Save Data Editor v1.37.0
+
+- SimCity: entri baru yang bisa diedit —
+  Kunci Platinum, Tiket Emas, Poin Vu, Token
+  Cahaya, dan Poin Pas Wali Kota. Kunci
+  Platinum dan Poin Vu ditulis bersama
+  cermin statistiknya di profil; Tiket Emas
+  ditulis sebagai stok storage bersama
+  cermin profilnya; Token Cahaya dan Poin
+  Pas adalah penghitung bernama di file
+  (Poin Pas dicari menurut musim berjalan,
+  tidak dikunci ke satu musim).
+
+- Tombol "Bangunan Langka (99)": 45 bangunan
+  langka/ikonik (termasuk eksklusif Pas Wali
+  Kota musim ini) di-set tepat 99 di stok
+  storage — yang sudah ada diturunkan/
+  dinaikkan ke 99, yang belum ada
+  ditambahkan.
+
+- Kapasitas gudang DIPISAH: "Kapasitas
+  Gudang Kota" hanya menulis angka
+  kapasitas kota (terbukti menempel), dan
+  "Gudang Material Maksimal" menaikkan
+  bangunan Gudang Material ke tier L97
+  (kapasitas 596 — kapasitas Material
+  ternyata turunan tier bangunan, bukan
+  angka tersimpan; cara lama menulis angka
+  turunan terbukti tidak menempel dan
+  dihapus). Tombol Material terkunci bila
+  sudah L97 dan menjelaskan lewat dialog
+  bila bangunannya belum ada.
+
+- Tombol "Menara Vu Maksimal": Menara Vu
+  dinaikkan ke level tertinggi (L18)
+  beserta ID konten pendampingnya, 11 item
+  Vu di-set 999, dan Poin Vu di-set 9999.
+  Terkunci bila sudah L18; dialog
+  penjelasan bila menara belum ada / masih
+  reruntuhan.
+
+- Tombol "Kartu Perang (5)": lima kartu
+  perang (Magnetism, Anaconda, Horn,
+  Rubber Duckies, Shield Buster) di-set ke
+  nilai 5. Booster perang belum termasuk
+  (tempat stoknya belum ditemukan).
+  Perang Klub berjalan di server — game
+  bisa menimpa hasil edit saat sinkronisasi.
+
+- Tombol "Buka Pas Wali Kota": Poin Pas
+  di-set 99.999 dan jalur premium dicoba
+  dibuka. Bagian premium berstatus
+  PERCOBAAN: premium aslinya transaksi
+  server dan bisa ditimpa sinkronisasi.
+
+- Fitur TEMPLAT SimCity: empat templat
+  sekali tahan — "Sesuai Spesifikasi",
+  "Sultan Penuh", "Perang Klub", dan
+  "Pembangun Kota" — menerapkan sekumpulan
+  editan tertahan sekaligus (mata uang,
+  item, kartu, tier bangunan, area).
+  Seperti biasa, semuanya baru tertulis
+  sesudah menekan Simpan File. Templat
+  tidak menyentuh level akun.
+
+# Save Data Editor v1.36.0
+
+- Impor tata letak kota SimCity: validasi
+  posisi DIHAPUS atas permintaan pengguna.
+  Sebelumnya impor menolak langkah yang
+  dianggap melanggar aturan posisi model
+  (tabrakan / tidak menempel jalan) satu
+  per satu — saat dipakai mengembalikan
+  kota ke tata letak awal, 48 dari 54
+  langkah ditolak. Sekarang semua langkah
+  yang cocok diterapkan PERSIS seperti isi
+  berkas, dan Simpan File menulisnya apa
+  adanya juga.
+
+- Yang tetap dijaga: berkas rusak / format
+  salah tetap ditolak, dan berkas milik
+  kota/player lain tetap ditolak. Bangunan
+  di berkas yang sudah tidak ada di save
+  dilewati, bangunan baru di save yang
+  tidak ada di berkas dibiarkan, objek
+  tetap dunia tidak dipindah — semuanya
+  tetap dilaporkan di dialog ringkasan.
+
+- Dialog hasil impor kini memuat
+  peringatan: impor ini tanpa pemeriksaan
+  tabrakan/jalan — posisi diterapkan
+  persis seperti isi berkas. Pastikan
+  berkas tata letak yang diimpor memang
+  yang kamu inginkan.
+
+- Editor tata letak manual di dalam
+  aplikasi (geser / tukar per bangunan)
+  TIDAK berubah — validasinya tetap
+  seperti sebelumnya.
+
+- Susunan tombol SimCity dirapikan: kelima
+  tombol aksi (Tambah Item, Editor Tata
+  Letak, Suntik Item 999, Kapasitas Gudang,
+  Buka Semua Area Ekspansi) kini tinggal
+  dalam satu wadah berjudul "SIMCITY" —
+  empat tombol pertama dalam grid 2 kolom
+  yang kompak, tombol area tetap lebar
+  penuh di bawahnya. Fungsi dan perilaku
+  tiap tombol tidak berubah.
+
+# Save Data Editor v1.35.0
+
+- Tiga aksi SimCity baru, masing-masing satu
+  tombol saat file 0.pb terbuka. Semua aksi
+  ditahan dulu dan baru tertulis sesudah
+  kamu menekan Simpan File:
+
+- SUNTIK SEMUA ITEM (999): seluruh item
+  katalog (626 jenis, daftar yang sama
+  dengan pemilih "+ Tambah Item SimCity")
+  di-set TEPAT 999 di Gudang — yang belum
+  ada dibuat, yang sudah ada di-set menjadi
+  999 (bukan ditambah). Item di luar
+  katalog tidak disentuh. Ada dialog
+  konfirmasi dan ringkasan berapa item
+  dibuat / di-set. Ini mengikuti mekanisme
+  tambah item yang sudah terbit dan
+  terbukti diterima game.
+
+- KAPASITAS GUDANG MAKSIMAL (tombol
+  terpisah): kapasitas Gudang Kota dan
+  Gudang Material di-set 999999. Angka
+  kapasitas terbukti tersimpan langsung
+  di file dan tidak ditentukan oleh field
+  lain — tetapi penerimaan di dalam game
+  BELUM teruji: game bisa saja menghitung
+  ulang kapasitas saat memuat save.
+
+- BUKA SEMUA AREA EKSPANSI: semua area
+  tanah kota (132 area) dibuka sekaligus;
+  tanah yang baru terbuka masih kosong.
+  Sekali jalan dan terkunci: bila semua
+  area sudah terbuka, tombolnya nonaktif
+  bertuliskan "SEMUA AREA SUDAH TERBUKA"
+  dan tidak menulis apa pun. Impor tata
+  letak tidak pernah mengubah daftar
+  area. Penerimaan di dalam game BELUM
+  teruji — uji pertama sebaiknya pada
+  salinan save dengan cadangan.
+
+# Save Data Editor v1.34.0
+
+- Impor tata letak kota SimCity sekarang
+  TOLERAN: berkas JSON tata letak lama tetap
+  bisa dipakai untuk mengembalikan kota
+  walau save sudah berubah sejak berkas itu
+  diekspor. Bangunan yang ada di berkas tapi
+  sudah tidak ada di save dilewati, bangunan
+  baru di save yang tidak ada di berkas
+  dibiarkan di posisinya, dan langkah yang
+  bertabrakan dilewati satu per satu —
+  bukan lagi seluruh berkas ditolak seperti
+  sebelumnya.
+
+- Sesudah impor, aplikasi menampilkan
+  ringkasan hasil yang jelas: berapa
+  bangunan dipindah, berapa yang dilewati
+  beserta alasannya, dan berapa yang
+  dibiarkan. Bila tidak ada satu pun
+  bangunan yang bisa dipindah, impor
+  ditampilkan sebagai gagal.
+
+- Penolakan total kini hanya untuk berkas
+  yang rusak / formatnya salah, dan berkas
+  milik player lain (player_id tidak cocok).
+
+- Ekspor tata letak dan alur Simpan File
+  tidak berubah.
+
+# Save Data Editor v1.33.1
+
+- Perbaikan: tombol "+ EDITOR TATA LETAK KOTA"
+  (SimCity) sekarang benar-benar muncul — di
+  v1.32.0 tombol itu tidak tampil sama sekali
+  karena kesalahan penempatan layout (tersembunyi
+  di dalam baris tombol SimCity dengan lebar 0).
+  Kini tombolnya tampil lebar penuh tepat di
+  bawah tombol "+ TAMBAH ITEM SIMCITY" setiap
+  kali file SimCity (0.pb) terbuka, dan membuka
+  editor tata letak kota seperti seharusnya.
+
+- Tidak ada perubahan lain: semua fitur v1.33.0
+  (Homescapes semua file bisa dibuka/di-edit,
+  editor tata letak kota SimCity, ekspor/impor
+  JSON tata letak) tetap sama persis.
+
+# Save Data Editor v1.33.0
+
+- Homescapes: SEMUA
+  file di folder data
+  game sekarang bisa
+  dibuka dan diedit —
+  bukan hanya
+  SaveGame.db. Dari
+  katalog Homescapes
+  (atau Buka File
+  Save) kini tampil
+  juga: - File
+  tracking:
+  mtracking.bin,
+  ctracking.bin,
+  cmtracking.bin —
+  log
+  analitik/sinkron
+  game. Isinya tampil
+  per kunci seperti
+  dokumen JSON lain
+  dan bisa diedit;
+  saat menyimpan,
+  bagian awal asli
+  file dipertahankan
+  dan panjang total
+  file tidak berubah.
+  - File PLXE:
+  GameEvents.json
+  (jadwal event),
+  GlobalVars.xml
+  (variabel global —
+  entri per elemen
+  <value>, edit nilai
+  atributnya), dan
+  StoreProducts.json
+  (daftar harga toko)
+  — berkas
+  terenkripsi milik
+  game yang kini bisa
+  dibuka penuh di
+  aplikasi.
+
+- File tracking dan PLXE adalah file tunggal
+  (tidak ada sinkron .bak/.buf seperti
+  SaveGame.db) dan isinya data konfigurasi/log
+  game, bukan progres pemain — editnya
+  terverifikasi bolak-balik (decrypt ulang persis
+  sama) di aplikasi, tetapi penerimaan game atas
+  hasil edit kedua format ini belum teruji
+  di dalam game.
+
+- SaveGame.db tidak berubah sama sekali:
+  format, entri berlabel, dan sinkron file
+  pendamping tetap seperti v1.31.1.
+
+# Save Data Editor v1.31.1
+
+- Homescapes: field penting sekarang tampil
+  PALING ATAS dengan label Bahasa Indonesia —
+  Koin, Nyawa, "Nyawa ∞ sampai", dan Petir
+  Ekspedisi — tidak lagi terkubur di antara
+  ratusan entri store mentah. Item inventaris
+  ekspedisi (mis. IconDrop_Stone) juga tampil
+  sebagai entri tersendiri tepat di bawahnya,
+  bisa diedit jumlahnya langsung.
+
+- Path mentah tetap tertulis dalam kurung di
+  tiap label, jadi pencarian teks (mis.
+  "Properties.coins") tetap menemukannya.
+
+- Murni perubahan tampilan/urutan daftar:
+  format file, cara edit, nilai, dan sinkron
+  file pendamping .bak/.buf tidak berubah.
+
+# Save Data Editor v1.31.0
+
+- Game baru:
+  Homescapes (game
+  ke-17 di katalog
+  Pilih Game). Save
+  utamanya
+  SaveGame.db di
+  folder data game —
+  formatnya sudah
+  terpecahkan penuh
+  dan editnya
+  TERBUKTI diterima
+  game (demo koin
+  4510 → 999999
+  tampil di HUD).
+
+- Field bernama yang bisa diedit: Koin,
+  Nyawa, "Nyawa ∞ sampai" (batas waktu
+  nyawa tak terbatas — naikkan tahun
+  kedaluwarsanya supaya nyawa ∞ nyaris
+  permanen), Tiket Ekspedisi, Nama pemain,
+  plus semua kunci datar lain per store;
+  nilai objek/array tampil sebagai
+  sub-pohon JSON yang bisa diedit sebagai
+  teks. ID akun/tertaut (gameId, UsedIds)
+  hanya-lihat demi keamanan sinkronisasi.
+
+- Sinkron pendamping otomatis: SaveGame.db
+  selalu ditemani snapshot bergulir
+  SaveGame.db.bak dan SaveGame.db.buf —
+  saat menyimpan, edit yang sama diterapkan
+  ke keduanya supaya game tidak memulihkan
+  keadaan lama dari cadangan.
+
+- Catatan jujur: cara
+  membuka save
+  terbukti untuk set
+  save dari instalasi
+  ini; bila pembacaan
+  gagal pada
+  instalasi lain,
+  aplikasi menolak
+  file dengan pesan
+  jelas (bukan
+  mengedit file yang
+  tidak dikenal).
+  Level match-3 tidak
+  dibuat entri: ia
+  nilai turunan dari
+  level yang
+  diselesaikan, bukan
+  angka tersimpan.
+
+# Save Data Editor v1.30.0
+
+- OTR 2 – Offroad Simulator: SEMUA seksi
+  data pemain (UserData) kini terbuka dan
+  bisa diedit — tidak ada lagi seksi yang
+  tampil sebagai hex "terkunci". Ke-36 jenis
+  seksi sudah terdekode sampai level field
+  dari kode loader game-nya: ROAM, MAPS
+  (termasuk record spawn dan record peta),
+  CHAL, VEHC, VHCS lengkap dengan ekor
+  cat/material (warna cat, material per
+  part, bitset dekal), CHAR (kustomisasi
+  karakter), FAVO, VIPC, INVY, CARD, XADS,
+  CTRL, GUI, ITEM, TIME (timer event),
+  MULT (termasuk nama multiplayer — bisa
+  diganti, panjang bebas), SOFF, SEVE,
+  SEAS, DUST, ECST, SHOP, SEED, COLL,
+  INST, dan lainnya, di samping yang sudah
+  ada sejak v1.28.0 (saldo mata uang,
+  kendaraan, part, tugas, pencapaian,
+  statistik, PLAY, SETT, PWUP).
+
+- Versi data UserData (yang dulu terkunci)
+  kini bisa diedit sebagai angka biasa,
+  lengkap dengan label peringatan risikonya;
+  word header lain juga terbuka.
+
+- Isi yang memang bitstream mentah (set
+  aktor dan grid peta MAPS, daftar tuning,
+  data dekal) tampil sebagai editor heks
+  tervalidasi — panjangnya boleh berubah
+  mengikuti format game-nya; data heks
+  panjang-tetap (COLL, ekor ITEM) wajib
+  sama panjang persis.
+
+- SEED (state RNG game) ikut terbuka
+  dengan label peringatan risiko.
+
+- Field yang arti persisnya belum terbukti
+  berlabel jujur (INDIKASI) — tidak ada
+  nama karangan. Kunci field lama dari
+  v1.28.0 tidak berubah.
+
+# Save Data Editor v1.29.0
+
+- Pemilih "+ Tambah Item" SimCity BuildIt
+  ditulis ulang: katalog naik dari 543 menjadi
+  626 entri, kini berkelompok per kategori
+  (Bahan Mentah Pabrik, Bahan Bangunan, Barang
+  Produksi Pabrik, Barang Toko, Ekspansi Area,
+  Peningkatan Gudang, Pantai & Gunung, Spesial/
+  Token, Bangunan, Lainnya) dengan ikon vektor
+  kecil per kategori dan penjelasan Bahasa
+  Indonesia di tiap item — item ini apa dan
+  untuk apa.
+
+- 59 item langka/lawas yang terbukti ada di
+  save asli tapi dulu hilang dari pemilih kini
+  ikut: Chairs (Kursi), Grass, Textiles, Paint,
+  Shovel, dan varian level/regional/event
+  bangunan. Ditambah 12 item ekspansi resmi:
+  exhaust, wheel, dozerblade (ekspansi area),
+  camera, lock, bars (peningkatan gudang),
+  serta item pantai & gunung (lifesaver,
+  shipwheel, snorkel, snowboard, compass,
+  woolcap).
+
+- Nama tampilan kini memakai nama resmi dari
+  berkas teks game hasil ekstraksi massal:
+  312 dari 626 entri bernama resmi — 306
+  dengan nama Bahasa Indonesia (misalnya
+  Hammer tampil sebagai "Palu", Chairs
+  sebagai "Kursi", GoldenTicket sebagai
+  "Tiket Emas") dan 6 dengan nama Inggris
+  resmi (termasuk RailToken, yang memang
+  sudah termasuk dalam 626 entri ini).
+  Bangunan keluarga Wali Kota/OMEGA juga
+  bernama resmi (Mansion Wali Kota, Lab
+  OMEGA, NeoBank). Sebagian hubungan
+  id↔nama berstatus indikasi — namanya
+  tetap nama resmi dari teks game. Sisanya
+  314 entri memakai nama turunan id.
+  Pencarian di pemilih mencakup nama
+  Indonesia, nama Inggris, dan id.
+
+- Perbaikan: "Decrypt Semua" kini meneruskan
+  dokumen Happy Mall Story (save.dat dan
+  acct.bin) dan Dragon Mania Legends dengan
+  benar — sebelumnya keempat data itu hilang
+  saat daftar entri digabungkan ulang, seperti
+  yang sudah lama benar untuk OTR 2.
+
+# Save Data Editor v1.28.2
+
+- Perbaikan OTR 2 –
+  Offroad Simulator
+  di Pilih Game
+  (Root): lokasi save
+  yang benar ternyata
+  BUKAN file
+  config.dat di dalam
+  folder files game.
+  Di perangkat,
+  save-nya adalah dua
+  file bernama persis
+  filesconfig.dat
+  (save utama) dan
+  filesconfig.datB
+  (cadangan) yang
+  duduk di root
+  folder paket game —
+  game menulis path
+  tanpa pemisah
+  sehingga namanya
+  menyatu seperti
+  itu. Katalog
+  sekarang menunjuk
+  ke lokasi dan nama
+  yang benar, jadi
+  kedua file itu
+  muncul dan bisa
+  dibuka dari daftar
+  (deteksi tetap dari
+  isi file).
+
+# Save Data Editor v1.28.1
+
+- Perbaikan SimCity BuildIt: parser save utama
+  (0.pb) kini TAHAN PERUBAHAN POLA. Sebelumnya
+  file bisa ditolak hanya karena salinan cermin
+  statistik di dalam save nilainya tidak sama
+  persis dengan nilai utama — pola yang bergeser
+  sendiri seiring kota tumbuh (mis. tracker
+  Population di kota besar menyimpan angka
+  tier/milestone, bukan populasi saat ini).
+  Sekarang parser hanya memvalidasi struktur
+  file (gzip, bingkai dokumen, field inti);
+  perbedaan nilai cermin tidak lagi menolak
+  file. Saat menyimpan, nilai baru ditulis ke
+  field utama dan hanya ke salinan cermin yang
+  nilainya memang sama dengan nilai lama —
+  salinan lain dibiarkan utuh apa adanya.
+  File yang strukturnya rusak tetap ditolak
+  seperti sebelumnya.
+
+# Save Data Editor v1.28.0
+
+- Dukungan game baru:
+  OTR 2 – Offroad
+  Simulator (game
+  ke-16 di Pilih Game
+  (Root) — file
+  config.dat /
+  config.datB di
+  folder files game).
+  Save game ini TIDAK
+  terenkripsi:
+  kontainer biner
+  berisi entri
+  pengaturan dan satu
+  BLOB UserData
+  berisi data
+  permainan,
+  dilindungi segel
+  integritas. Editor
+  memverifikasi segel
+  itu saat membuka
+  file (file dengan
+  segel tidak cocok
+  ditolak) dan
+  menghitungnya ulang
+  otomatis setiap
+  menyimpan.
+
+- Yang bisa diedit: pengaturan kontainer
+  (MusicVolume, FxVolume, AutoDetail,
+  LevelOfDetail, GfxDetailOverride) dan field
+  UserData yang sudah terbukti dari reverse
+  engineering: saldo 11 mata uang (indeks 0 =
+  Coins), kendaraan yang dimiliki (VEHC), part
+  kendaraan aktif (VHCS), flags + id tugas saat
+  ini (TASK), status pencapaian per record
+  (ACHI), statistik (STA0), PLAY, SETT, dan PWUP.
+  Seksi UserData lain yang belum terpetakan
+  tampil hanya-lihat sebagai data mentah — tidak
+  ada byte yang hilang.
+
+- Pemetaan nama mata uang selain Coins (indeks 0)
+  belum pasti, jadi indeks 1..10 ditampilkan
+  sebagai "Currency 1..10" tanpa nama pasti.
+  Penanda misi selesai di TASK juga belum
+  terbukti — flags tugas ditampilkan sebagai
+  nilai mentah terstruktur, bukan tombol
+  "selesaikan misi".
+
+# Save Data Editor v1.27.1
+
+- SimCity BuildIt: save kota besar yang sebelumnya
+  DITOLAK editor kini bisa dibuka. Di save kota besar
+  (mis. level 19), tidak semua tracker statistik
+  Population1..6 di file bernilai sama dengan populasi
+  saat ini — sebagian adalah catatan tier/milestone
+  dengan nilai sendiri — dan pemeriksaan ketat
+  v1.26.1/v1.27.0 menolak file seperti itu secara
+  keseluruhan. Editor sekarang hanya mewajibkan
+  tracker yang memang mencerminkan populasi (minimal
+  satu) dan membiarkan tracker lain apa adanya: saat
+  populasi diedit, hanya tracker yang cocok yang
+  ditulis ulang, tracker tier/milestone tidak
+  disentuh. Semua pemeriksaan cermin statistik lain
+  dan penghitungan ulang segel tidak berubah.
+
+# Save Data Editor v1.27.0
+
+- SimCity BuildIt:
+  SEGEL SAVE
+  KINI DIDUKUNG —
+  simpan hasil edit
+  kini diterima game.
+  Editor sekarang
+  menghitung ulang
+  segel setiap kali
+  menyimpan file
+  SimCity —
+  melengkapi
+  penulisan semua
+  salinan cermin
+  statistik dari
+  v1.26.1.
+
+- Cara kerja: saat
+  file SimCity
+  dibuka, editor
+  membaca appdata.i3d
+  dari folder yang
+  sama sebagai bahan
+  pemeriksaan segel
+  (lewat Pilih Game
+  (Root) otomatis
+  terbaca; lewat
+  pemilih file dicoba
+  dari folder induk
+  bila bisa diakses).
+  File appdata.i3d
+  sendiri tidak
+  pernah diubah
+  editor.
+
+- Bila appdata.i3d tidak ditemukan di folder yang
+  sama, file SimCity tetap bisa dibuka dan dilihat,
+  tetapi MENYIMPAN DITOLAK dengan pesan bahwa segel
+  tidak bisa dihitung ulang — editor tidak pernah
+  menulis file SimCity tanpa segel baru, karena game
+  pasti menolaknya. Solusinya: buka file lewat
+  Pilih Game (Root) agar appdata.i3d terbaca.
+
+# Save Data Editor v1.26.2
+
+- SimCity BuildIt:
+  file appdata.i3d
+  kini MUNCUL di
+  Pilih Game (Root)
+  dan bisa dibuka
+  (hanya lihat). File
+  ini sebelumnya
+  tidak didukung
+  karena formatnya
+  belum diketahui;
+  hasil reverse
+  engineering
+  membuktikan isinya
+  BUKAN data progres
+  — file 204 byte ini
+  adalah wadah
+  integritas
+  sederhana berisi
+  token per-instal
+  yang dibuat game
+  sekali saat pertama
+  dipasang. Saat
+  dibuka, editor
+  memvalidasinya lalu
+  menampilkan status
+  pemeriksaannya dan
+  isi payload sebagai
+  hex. Semua
+  hanya-lihat:
+  mengubah token
+  instal tidak ada
+  gunanya dan
+  berisiko game
+  menganggap instal
+  berbeda.
+
+# Save Data Editor v1.26.1
+
+- SimCity BuildIt: perbaikan simpan save utama (0.pb /
+  0.pb.x). Di dalam save, tiap statistik ternyata
+  tersimpan sebagai beberapa salinan yang sama — uang
+  Simoleons dan SimCash tersimpan 2 kali, populasi
+  sampai 9 kali, kebahagiaan 3 kali, kapasitas dan
+  level 2 kali — dan game selalu menulis semuanya
+  sekaligus. Editor sebelumnya hanya mengubah satu
+  salinan, jadi file hasil edit tidak konsisten dengan
+  salinan lainnya. Sekarang setiap edit uang, populasi,
+  kebahagiaan, kapasitas, dan level otomatis
+  diselaraskan ke SEMUA salinannya dalam sekali simpan.
+  Bila ada salinan yang tidak ditemukan / tidak cocok
+  di sebuah file, file itu ditolak (tidak ditulis
+  setengah-setengah) demi keamanan save. Tampilan
+  entri tidak berubah (tetap 9 entri); XP dan
+  inventaris memang hanya tersimpan satu kali, jadi
+  tidak berubah perilakunya.
+
+# Save Data Editor v1.26.0
+
+- Game baru: Warung Life Simulator — file save slot
+  simpanan_1.json / simpanan_2.json / simpanan_<nomor>.json
+  kini MUNCUL di Pilih Game (Root) dan bisa dibuka +
+  diedit. Save game ini JSON polos (tanpa enkripsi):
+  tiap field level atas (uang, saldo_digital, tingkat,
+  hari, energi, dst.) tampil sebagai entri yang bisa
+  diubah di editor JSON seperti biasa. Simpan ulang
+  mempertahankan format asli file untuk field yang
+  tidak diedit (indent tab, tanpa newline di akhir —
+  rebuild tanpa edit byte-identik). File lain di folder
+  yang sama sengaja TIDAK ditampilkan supaya tidak
+  ikut teredit: akun.json (sesi login), file cadangan
+  cloud, file .bak, dan cache. Katalog kini 15 game.
+
+# Save Data Editor v1.25.2
+
+- SimCity BuildIt: file 0.pb.x kini MUNCUL di pemilih
+  file folder SimCity. Game kadang menyisihkan save
+  utamanya dengan nama 0.pb.x (di folder hanya ada
+  0.pb.x, tanpa 0.pb) sehingga sebelumnya save utama
+  tidak bisa dibuka dari aplikasi. Format 0.pb.x
+  terbukti persis sama dengan 0.pb, jadi file itu
+  terbuka di editor save utama SimCity yang sama
+  (perutean berbasis isi file, bukan nama) dan saat
+  disimpan tertulis kembali ke nama 0.pb.x yang sama —
+  tidak diganti menjadi 0.pb. File .pb lain tidak
+  berubah perilakunya.
+
+# Save Data Editor v1.25.1
+
+- Perbaikan lompatan pencarian di layar detail entri:
+  tombol ‹ › (dan lompatan otomatis ke hasil pertama)
+  sekarang benar-benar TELEPORT — tampilan langsung
+  menggulir ke field yang cocok, di mana pun posisinya
+  di dalam entri (termasuk field di dalam grup yang
+  tadinya tertutup, pada entri JSON besar seperti
+  itemData PC Simulator maupun entri Criminal Case).
+  Sebab bugnya: baris tujuan di grup tertutup sudah
+  dibangun oleh pencarian tetapi belum pernah
+  ter-layout (grupnya masih tersembunyi), sehingga
+  perintah gulir lama diam-diam gagal tanpa menggulir
+  sama sekali. Kini aplikasi menunggu layout selesai
+  dulu, membuka grup induknya, lalu menggulir tepat ke
+  baris + posisi karakter hasil pencarian dan
+  menyorotnya. Perilaku pencarian lain (jeda debounce,
+  sorotan, hitungan hasil) tidak berubah.
+
+# Save Data Editor v1.25.0
+
+- Happy Mall Story:
+  isi 7 seksi
+  save.dat kini
+  tampil sebagai
+  FIELD BERNAMA yang
+  bisa diedit (hasil
+  audit penuh format
+  internal seksi),
+  bukan hex mentah
+  lagi: - PlayerData:
+  coins, diamonds,
+  nama pemain,
+  maxWorker,
+  tutorialStep,
+  playTimeLapsed,
+  avatarID,
+  donatedCoinNum,
+  language, dan flag
+  pengaturan (BGM,
+  SE, iklan,
+  notifikasi, klik
+  turis, dll.) bisa
+  diedit. -
+  ItemManager:
+  itemCount (jumlah
+  kepemilikan) per
+  indeks item (87
+  indeks) dan
+  coinCost/diamondCost
+  per entri toko bisa
+  diedit. - NPCData:
+  bonusMaxCoin per
+  entri NPC bisa
+  diedit. -
+  MapObjectManager:
+  earnings per
+  bangunan bisa
+  diedit. - TourData:
+  tourState,
+  tourEndTime, nama
+  penolong
+  (helperName) dan
+  helperLevel bisa
+  diedit. - Field
+  struktural
+  (hitungan
+  daftar/vektor,
+  versi, kunci map)
+  dan bagian yang
+  belum terpetakan
+  tampil bernama
+  sebagai hanya-lihat
+  atau "data mentah
+  (dipertahankan)" —
+  tidak ada byte yang
+  hilang atau
+  bergeser saat
+  menyimpan; nilai di
+  file memang polos
+  (obfuscation hanya
+  di memori game).
+  Rakit ulang tanpa
+  edit tetap
+  byte-identik, dan
+  pemeriksaan
+  integritas file
+  dihitung ulang dan
+  diverifikasi setiap
+  simpan. Bila
+  struktur file tidak
+  cocok persis dengan
+  peta audit,
+  aplikasi otomatis
+  kembali ke tampilan
+  hex per seksi
+  seperti v1.24.0.
+
+# Save Data Editor v1.24.0
+
+- Dialog "Pilih Game (Root)" diperbaiki total:
+  - BUG "semua game Tidak terpasang": sejak Android 11,
+    PackageManager tidak "melihat" aplikasi lain tanpa
+    deklarasi <queries> di manifest — ikon + versi selalu
+    gagal diambil walau game-nya terpasang. Kini ke-14
+    paket game dideklarasikan, sehingga tiap game
+    menampilkan IKON ASLI aplikasinya dan subjudul
+    "Terpasang • versi X • ..." (atau "Tidak terpasang"
+    bila memang tidak ada).
+  - Dua game baru di katalog: Happy Mall Story dan
+    Dragon Mania Legends.
+
+- Dukungan Happy Mall
+  Story
+  (com.happylabs.happymall2):
+  save.dat (formatnya
+  sudah terpecahkan
+  penuh) terbuka
+  sebagai entri
+  header (versi +
+  status pemeriksaan
+  — hanya lihat) + 7
+  seksi payload
+  (PlayerData s.d.
+  InventoryData)
+  sebagai hex yang
+  bisa diedit; simpan
+  menghitung ulang
+  pemeriksaan
+  integritas dan
+  offset seksi, rakit
+  ulang tanpa edit
+  byte-identik.
+  acct.bin (struct
+  mentah 296 byte,
+  tanpa enkripsi)
+  tampil sebagai satu
+  entri hex
+  hanya-lihat.
+
+- Dukungan Dragon Mania Legends
+  (com.gameloft.android.AMAZ.GloftDRLAS, folder
+  no_backup/dml_local): state_k3.bin (profil pemain) dan
+  state_k4.bin (data sesi) — header kecil + zlib JSON,
+  diedit lewat editor JSON seperti biasa; simpan
+  mengemas ulang sesuai format aslinya (k4 byte-identik
+  tanpa edit; k3 isi JSON identik, waktu unix di header
+  mengikuti waktu simpan).
+
+# Save Data Editor v1.23.0
+
+- Optimasi performa (keluhan lag saat membuka dan mengedit
+  save besar, mis. itemData PC Simulator):
+  - Editor detail kini membangun baris secara BERTAHAP:
+    beberapa field pertama tampil langsung, sisanya
+    dibangun sedikit demi sedikit per frame — layar tidak
+    lagi membeku saat membuka entri berisi ratusan field.
+  - Mengetik di editor jauh lebih ringan: pembersihan
+    sorotan pencarian tidak lagi memindai semua baris pada
+    setiap ketukan, dan pencarian di dalam detail kini
+    memakai debounce 200 ms seperti daftar utama.
+  - Autosave draf editan dipindah ke thread latar (dulu
+    validasi + rakit ulang seluruh dokumen berjalan di UI
+    thread tiap jeda mengetik, terasa patah-patah berkala).
+  - Daftar utama: cuplikan nilai entri kini dibatasi
+    sebelum dirapikan (nilai raksasa seperti ikon base64
+    tidak lagi dipindai utuh pada tiap baris yang lewat)
+    dan baris daftar memakai ViewHolder.
+  - Tombol "Decrypt Semua" dan pembacaan berkas dari
+    pemilih file kini berjalan di thread latar, bukan
+    membekukan layar.
+
+# Save Data Editor v1.22.1
+
+- Perbaikan pemilihan strategi root (lanjutan v1.22.0):
+  diagnostik dari perangkat user membuktikan "su -c"
+  biasa lolos uji lama (uid=0 + bisa membaca /data/data)
+  padahal isinya hanya tampilan kosong semu — folder
+  game lain tetap "tidak ditemukan", sementara bentuk
+  mount-master (su -M / su --mount-master) terbukti
+  bisa membaca folder tujuan. Kini strategi root diuji
+  langsung pada PATH TUJUAN yang akan dibuka (untuk
+  file: folder induknya); strategi pertama yang
+  berhasil membaca tujuan itulah yang dipakai dan
+  diingat untuk tujuan tersebut. Cadangan uid=0 tidak
+  lagi dianggap pemenang terbukti.
+
+- Sintaks nsenter disesuaikan untuk toybox
+  (bentuk gabung -t1) sebagai cadangan terakhir.
+
+- Baris "Strategi aktif" pada dialog diagnostik kini
+  menunjukkan pemenang yang sebenarnya untuk path
+  yang sedang dibuka.
+
+# Save Data Editor v1.22.0
+
+- Perbaikan akses root folder /data/data (game berkatalog
+  /data/user/0 seperti Pou dan Sniper 3D yang selalu gagal
+  dibuka di sebagian perangkat root):
+  - Root kini memakai RANTAI STRATEGI: "su -c" dicoba
+    dulu, lalu bentuk namespace mount global
+    (su -M / su --mount-master), lalu nsenter ke
+    namespace mount init (PID 1), lalu "su 0 -c".
+    Strategi pertama yang terbukti bisa membaca
+    /data/data dipakai untuk semua operasi sesi itu —
+    mengatasi shell root yang terkurung di namespace
+    aplikasi sehingga folder game lain "tidak ditemukan"
+    padahal ada.
+  - Semua kegagalan membuka folder/file lewat root kini
+    menampilkan DIALOG DIAGNOSTIK lengkap (bukan toast):
+    hasil uji tiap strategi root, identitas shell (id +
+    konteks SELinux), dan hasil ls folder tujuan.
+
+- Izin baca/tulis file penyimpanan bersama: aplikasi
+  kini menawarkan izin akses semua file (Android 11+,
+  dari Pengaturan) atau izin penyimpanan klasik
+  (Android 10 ke bawah), supaya file save bisa dibaca
+  dan ditulis langsung dari penyimpanan bersama.
+  Penolakan izin tidak menghalangi fitur root.
+
+# Save Data Editor v1.21.1
+
+- Diagnostik folder root yang gagal dibuka (mis.
+  Sniper 3D dari katalog): dialog kini menampilkan
+  path kanonis yang dicoba (/data/data/...) dan hasil
+  pemeriksaan shell root — identitas root (id +
+  konteks SELinux), hasil ls pada folder tujuan, dan
+  apakah /data/data bisa dibaca sama sekali — supaya
+  penyebabnya pasti: folder memang tidak ada, atau
+  root terhalang ke data privat aplikasi lain.
+
+- Akses folder root: bila bentuk /data/data gagal,
+  otomatis dicoba juga bentuk asli /data/user/0/.
+
+# Save Data Editor v1.21.0
+
+- Anti lag & anti crash untuk data besar (permintaan
+  user, pola seperti MT Manager):
+  - Daftar entri kini ditampilkan per halaman (200
+    entri per jendela, membesar otomatis saat digulir
+    mendekati ujung, dengan baris penanda "menampilkan
+    X dari Y entri") — file berisi ribuan entri (mis.
+    file .pb SimCity) tidak lagi dirender sekaligus.
+  - Pencarian di daftar memakai debounce 250 ms:
+    filter dihitung sekali setelah selesai mengetik,
+    bukan per ketukan.
+  - Di layar detail, grup field besar yang tertutup
+    tidak dibangun sampai pertama kali dibuka (muat
+    malas per potongan) — entri raksasa terbuka ringan;
+    pencarian di dalam detail tetap menjangkau semua
+    field (grup dibangun saat mencari).
+  - Geser antar entri di layar detail: tombol
+    "‹ Sebelumnya / Berikutnya ›" + label "Entri X
+    dari Y". Editan entri yang sedang dibuka
+    diterapkan ke memori dulu sebelum berpindah,
+    jadi tidak hilang.
+
+# Hozin Tahu Bulat Save Tool v1.20.2
+
+- Update di dalam
+  aplikasi: aplikasi
+  mengecek
+  hozinking.my.id/app-update/<token>/latest
+  — otomatis sekali
+  saat aplikasi
+  dibuka dan manual
+  lewat tombol baru
+  "Cek Update".
+  Sesudah unduh,
+  aplikasi
+  mencocokkan
+  ringkasan (hash)
+  berkas unduhan
+  dengan yang
+  seharusnya sebelum
+  memasang (beda =
+  dibatalkan). APK
+  diunggah OTOMATIS
+  oleh CI ke server
+  setiap rilis
+  selesai. Perlu izin
+  "pasang aplikasi
+  tidak dikenal"
+  untuk Save Data
+  Editor saat pertama
+  kali memasang.
+
+# Hozin Tahu Bulat Save Tool v1.20.1
+
+- Changelog kini tampil sebagai DAFTAR versi: ketuk
+  satu versi untuk membuka log perubahannya (bukan
+  lagi semua teks mentah ditampilkan sekaligus).
+
+- Perbaikan folder root "tidak ditemukan": path
+  /data/user/0/... kini diterjemahkan ke bentuk
+  kanonis /data/data/... sebelum dibaca root (di
+  namespace KernelSU bentuk symlink itu kadang tidak
+  ter-resolve, jadi folder game yang sebenarnya ada
+  terbaca tidak ditemukan — menimpa banyak game di
+  katalog: Sniper 3D, Food Truck, Pocong, Pou, EC2,
+  Tahu Bulat, Criminal Case).
+
+- Resume folder terakhir kini senyap: bila foldernya
+  sudah tidak ada saat aplikasi dibuka, resume cukup
+  dibersihkan tanpa toast error; pesan "folder tidak
+  ditemukan" saat mengetuk game kini menambahkan
+  petunjuk (game mungkin belum terpasang / belum
+  pernah dimainkan).
+
+# Hozin Tahu Bulat Save Tool v1.20.0
+
+- Dukungan Epic
+  Conquest 2 (diport
+  dari aplikasi
+  ec2-save-tool):
+  file PlayerPrefs
+  XML
+  com.GacoGames.EC2.v2.playerprefs.xml
+  kini bisa dibuka
+  dan diedit — nama +
+  nilai ter-obfuscate
+  dibuka otomatis dan
+  ditulis ulang saat
+  simpan persis
+  seperti aslinya.
+  Konten biner
+  (hungryness,
+  lovemeter,
+  account_created)
+  tampil sebagai hex
+  dan hanya-baca. EC2
+  juga masuk katalog
+  Pilih Game (Root).
+
+- Dukungan Pou: file
+  me.pou.app_preferences.xml
+  bisa dibuka dan
+  diedit — state game
+  (JSON plaintext)
+  bisa diubah dan
+  tanda pemeriksaan
+  (check) dihitung
+  ulang otomatis saat
+  simpan. Check,
+  session, version,
+  dan revision
+  dikunci (ikut
+  menentukan tanda
+  pemeriksaan itu).
+
+- Pocong Outbreak +
+  Food Truck Tahu
+  Bulat: sekadar
+  penegasan —
+  decrypt-nya
+  sebenarnya SUDAH
+  didukung sejak
+  versi sebelumnya;
+  yang baru di seri
+  1.19.x adalah entri
+  katalog root-nya.
+
+# Hozin Tahu Bulat Save Tool v1.19.4
+
+- Katalog Pilih Game (Root) tambah Pou (path dari user):
+  save di shared_prefs/me.pou.app_preferences.xml.
+
+# Hozin Tahu Bulat Save Tool v1.19.3
+
+- Resume dikoreksi sesuai maksud user: yang diingat
+  BUKAN file terakhir, melainkan FOLDER save terakhir
+  dari game terakhir. Saat aplikasi dibuka lagi,
+  penjelajah langsung kembali ke folder itu (mis. folder
+  slot GTA SA) supaya bisa cepat memilih slot save lain
+  (save1 -> save2) tanpa menelusuri dari awal.
+
+- Katalog Pilih Game (Root) tambah 2 game (path dari
+  user): Food Truck Tahu Bulat (Datadata / Configdata)
+  dan Sniper 3D (savegame.bin — format FSD1 yang sudah
+  didukung aplikasi). Ditambah Pocong Outbreak
+  (save_data_rilis.owndata).
+
+# Hozin Tahu Bulat Save Tool v1.19.2
+
+- Pilih Game (Root) diperbagus (umpan balik pengujian):
+  daftar game kini menampilkan IKON asli tiap game dan
+  VERSI game terpasang (diambil dari APK-nya lewat
+  PackageManager); dialog memakai daftar berikon dan
+  TIDAK lagi tertutup saat menyentuh area di luar kotak
+  (tutup lewat tombol Batal atau pilihan).
+
+- Penjelajah folder save disaring per game: yang tampil
+  hanya file/folder yang berhubungan dengan save data
+  (SimCity: *.pb + ids; Hybrid Animals: folder Slot_* /
+  General; PC Simulator: *.pc; Citampi: *.sav; Criminal
+  Case: *.json; Tahu Bulat: *.owndata/*.own; GTA SA:
+  *.b). Di dalam folder slot, semua file ditampilkan.
+  Ada baris "Kembali" untuk naik satu folder.
+
+- Resume otomatis: file terakhir yang dibuka (dari root
+  maupun pemilih file) dibuka kembali sendiri saat
+  aplikasi dijalankan lagi.
+
+- Tombol Decrypt Semua dan Simpan kini redup/abu-abu
+  dan tidak bisa dipencet selama belum ada file dibuka.
+
+- Pesan error root lebih jelas: dibedakan antara "file/
+  folder tidak ditemukan" dan "tidak bisa dibaca".
+
+# Hozin Tahu Bulat Save Tool v1.19.1
+
+- Katalog Pilih Game (Root) bertambah: PC Simulator
+  (folder saves — file .pc nama apa pun bisa dipilih,
+  tidak terkunci satu nama scene), Citampi Stories
+  (folder files game — pilih file .sav di dalamnya) dan
+  Criminal Case (folder data privat — pilih hh.json /
+  game_state.json / best_scores.json; blank.png kini
+  diambil otomatis lewat root dari folder yang sama,
+  jadi tidak perlu memilih blank.png manual).
+
+- Nama aplikasi diganti menjadi "Save Data Editor"
+  (nama di launcher; paket dan data aplikasi tidak
+  berubah, update terpasang seperti biasa).
+
+- Menu Changelog baru: tombol "Changelog" di layar
+  utama membuka riwayat perubahan semua versi, dari
+  rilis awal sampai versi ini.
+
+- Tahu Bulat dan GTA San Andreas kini mode folder juga:
+  pilih file save/slot mana pun di folder game-nya,
+  tidak terkunci satu nama file.
+
+# Hozin Tahu Bulat Save Tool v1.19.0
+
+- Fitur baru: tombol "Pilih Game (Root)" di layar utama.
+  Daftar game yang save-nya sudah didukung bisa diklik
+  untuk langsung membuka file save dari folder data
+  game-nya lewat root (su — Magisk / KernelSU Next /
+  SuperSU), tanpa menyalin file manual:
+  SimCity BuildIt (folder files — pilih file .pb),
+  Hybrid Animals (folder files — pilih folder slot lalu
+  file-nya), Tahu Bulat (walaidwjss2.owndata di data
+  privat), dan GTA San Andreas slot 2 (mode Android
+  unprotected). Tombol Simpan menulis hasil edit kembali
+  ke path game-nya langsung; penulisan menimpa isi file
+  di tempat sehingga pemilik/izin file asli tidak
+  berubah. Perangkat tanpa root tetap memakai tombol
+  Buka File Save seperti biasa. Game lain menyusul
+  begitu path save-nya ditambahkan ke katalog.
+
+# Hozin Tahu Bulat Save Tool v1.18.0
+
+- SimCity BuildIt —
+  file .pb LAIN kini
+  bisa dibuka dan
+  diedit penuh: 64.pb
+  (metadata login),
+  65.pb (log
+  analitik), 67.pb
+  (cache key-value),
+  71.pb (cache teks
+  lokalisasi), dan
+  73.pb (kosong).
+  Bungkusnya sama
+  dengan 0.pb (data
+  protobuf
+  terkompres, tanpa
+  enkripsi); isinya
+  diurai oleh editor
+  protobuf generik:
+  setiap field
+  menjadi entri —
+  angka (varint) dan
+  teks bisa diedit,
+  data biner tampil
+  hanya-lihat. Simpan
+  diverifikasi dengan
+  parse ulang sebelum
+  file ditulis.
+
+- File "ids" SimCity (teks pola id pemain) juga bisa
+  dibuka dan diedit sebagai satu teks utuh.
+
+- appdata.i3d BELUM didukung: isinya blob terenkripsi
+  204 byte yang skemanya belum terpecahkan (statis per
+  akun) — mengedit byte-nya membabi buta tidak ada
+  gunanya, jadi file itu sengaja tidak dibuka.
+
+# Hozin Tahu Bulat Save Tool v1.17.0
+
+- SimCity BuildIt — katalog item DIPERLUAS dari 22 menjadi
+  543 item, hasil audit menyeluruh ke data game v1.84.1:
+  setiap id terbukti dengan hash djb2 yang cocok (44 id
+  tingkat A — hash-nya ada di save asli pada posisi id;
+  sisanya tingkat B — definisi/referensi item di data
+  game). Kini mencakup semua bahan baku produksi (Metal,
+  Wood, Plastic, Seeds, Minerals, Chemicals, Glass),
+  item-item toko dan pengiriman (Planks, Hammer, Bricks,
+  Cement, Donuts, Fish, ...), bahan ekspansi dan storage,
+  kartu bencana dan kereta, token, droppable, sampai
+  ratusan bangunan semua level.
+
+- Bonus audit: hash misterius di storage (2616189533)
+  teridentifikasi sebagai U57_5_Saltwater_Treatment_Plant_L1
+  — entri storage kini bernama lengkap, tidak ada lagi
+  entri "#angka" untuk save yang diaudit.
+
+- 12 id disisihkan dari pemilih: varian WIP/dummy/monster
+  (konten belum jadi) dan satu id berbukti lemah.
+
+- Risiko tidak berubah: item/bangunan yang belum terbuka
+  di levelmu bisa dibersihkan game, dan hasil edit bisa
+  ditimpa sinkronisasi server.
+
+# Hozin Tahu Bulat Save Tool v1.16.1
+
+- Perbaikan SimCity BuildIt: menyimpan file 0.pb selalu
+  gagal verifikasi di v1.16.0 ("Verifikasi gagal — file
+  TIDAK ditulis"). Penyebabnya rentang run inventaris
+  dimulai dari varint panjang entri pertama, bukan dari
+  tag-nya, sehingga hasil rakit ulang menyisakan satu
+  tag yatim dan parse ulang menolaknya. File asli tidak
+  pernah tertimpa (pemeriksaan keamanan bekerja), dan
+  kini rentang dimulai dari tag sebagaimana mestinya —
+  terverifikasi di save asli: rakit ulang tanpa edit
+  byte-identik dan edit dompet/kota/inventaris lolos
+  parse ulang.
+
+# Hozin Tahu Bulat Save Tool v1.16.0
+
+- SimCity BuildIt — MODE PENUH: inventaris/storage kini
+  tampil dan bisa diedit. Struktur storage ditemukan di
+  dokumen state permainan (field 11): peta {hash djb2 dari
+  id item -> jumlah} yang menyatukan item produksi dan
+  bangunan yang belum dipasang (terbukti dari diff dua
+  save asli: stok bergerak dua arah persis perilaku
+  storage).
+
+- Setiap item menjadi entri "scItem/<id>" (atau
+  "scItem/#<hash>" bila id-nya belum teridentifikasi) —
+  ubah jumlahnya seperti entri lain lalu Simpan File.
+  Jumlah 0 = stok kosong (entri dipertahankan, sama
+  seperti perilaku game sendiri).
+
+- Tombol baru "+ Tambah Item SimCity" (muncul saat file
+  SimCity terbuka): menambah item dari katalog 22 id yang
+  terbukti dari save asli — Metal, Nails, Wood, Golden
+  Ticket, token ekspansi (City/Beach/Mountain), Rail
+  Token, Token Turtle/Cheetah/Llama, Token Factory
+  2x/4x/12x, dan 8 bangunan layanan kota (pemadam, klinik,
+  polisi, sampah, sewage L1/L2, menara air, pembangkit
+  angin). Item yang sudah ada jumlahnya +1; jumlah akhir
+  bebas diatur lewat entrinya.
+
+- Risiko tetap sama seperti edit dompet: hasil edit bisa
+  ditimpa sinkronisasi server EA, dan menambah bangunan
+  yang belum terbuka levelnya bisa dibersihkan game.
+
+# Hozin Tahu Bulat Save Tool v1.15.1
+
+- SimCity BuildIt: SEMUA entri kini bisa diedit (atas
+  permintaan user) — nama pemain, level, XP, kebahagiaan,
+  populasi, dan kapasitas tidak lagi dikunci, menyusul
+  dompet (Simoleons, SimCash, field ketiga) yang sudah
+  bisa diedit sejak v1.15.0. Edit nama memakai teks
+  ber-kutip (mis. "Hozin King").
+
+- Ingat: nama/level/XP/kebahagiaan/populasi/kapasitas
+  adalah nilai turunan — game menghitungnya dari bangunan
+  dan progres, jadi hasil edit di entri-entri itu bisa
+  dihitung ulang atau ditimpa game; catatan ini juga
+  tertulis di tiap entri di dalam aplikasi.
+
+# Hozin Tahu Bulat Save Tool v1.15.0
+
+- Game baru: SimCity BuildIt (com.ea.game.simcitymobile_row)
+  — aplikasi kini membuka file save utama game (0.pb dari
+  folder files game), dikenali dari isi file (magic gzip +
+  parse ketat termasuk verifikasi CRC member gzip). File
+  .pb lain (64/65/67/71/73.pb) adalah cache/log dan tidak
+  didukung.
+
+- Format ditemukan
+  dari REA lalu
+  dibuktikan ke file
+  asli + tangkapan
+  layar: TIDAK ada
+  enkripsi — isinya
+  data protobuf
+  terkompres. 0.pb
+  adalah file
+  multi-dokumen:
+  profil LiveOps
+  (tipe 15), Player +
+  City (tipe 13), dan
+  state permainan
+  (tipe 12), ditambah
+  data penutup yang
+  dipertahankan apa
+  adanya.
+
+- Yang bisa diedit: DOMPET di kepala dokumen state
+  permainan — Simoleons dan SimCash (plus field dompet
+  ketiga yang 0 di save user; kemungkinan kunci emas,
+  belum terverifikasi). Nama pemain, level, XP,
+  kebahagiaan, populasi, dan kapasitas tampil sebagai
+  info saja (nilai turunan yang dihitung game).
+
+- Catatan: SimCity adalah game online — saldo juga
+  tercatat di server EA, jadi hasil edit bisa ditimpa
+  sinkronisasi server; itu di luar kendali format file.
+
+# Hozin Tahu Bulat Save Tool v1.14.1
+
+- Criminal Case:
+  blank.png kini
+  cukup dipilih SATU
+  KALI. Setelah
+  pertama kali
+  berhasil membuka
+  file, aplikasi
+  mengingat bahan
+  pembuka dari
+  blank.png (file itu
+  dibuat game sekali
+  per perangkat dan
+  tidak pernah
+  berubah), dan
+  setiap file
+  Criminal Case
+  berikutnya dari
+  perangkat yang sama
+  langsung terbuka
+  otomatis tanpa
+  diminta memilih
+  apa-apa lagi. Bila
+  bahan tersimpan
+  tidak cocok
+  (misalnya save dari
+  HP lain), aplikasi
+  kembali meminta
+  blank.png dan
+  menimpa simpanan
+  dengan yang baru.
+
+# Hozin Tahu Bulat Save Tool v1.14.0
+
+- Game baru: Criminal Case (com.prettysimple.
+  criminalcaseandroid) — aplikasi kini membuka file save
+  game (hh.json, game_state.json, sales.json,
+  best_scores.json, user_settings.json, product_info.json,
+  dl_cache.json, dst.), dikenali dari isi file (teks
+  base64 pada file *.json).
+
+- Format ditemukan
+  dari REA game
+  v2.45.2: berkas
+  save terenkripsi
+  yang bahan
+  pembukanya disimpan
+  game di file
+  blank.png pada
+  folder yang sama.
+  Rincian skema
+  sengaja tidak
+  ditulis di catatan
+  ini.
+
+- Alur buka: pilih
+  file .json
+  terenkripsinya,
+  aplikasi meminta
+  file blank.png dari
+  folder yang sama,
+  lalu file langsung
+  terbuka. Plaintext
+  bisa berupa objek
+  JSON (entri = field
+  top-level) atau
+  array JSON (entri =
+  elemen array).
+  Simpan ulang
+  memakai bahan
+  pembuka yang sama
+  dan diverifikasi di
+  memori sebelum
+  ditulis.
+
+- Terverifikasi ke file ASLI: satu blank.png membuka
+  hh.json (jadwal 22 event), game_state.json,
+  user_settings.json, sales.json, best_scores.json,
+  product_info.json (katalog toko 66 KB) dan dl_cache.json
+  — semuanya valid.
+
+# Hozin Tahu Bulat Save Tool v1.13.1
+
+- Perbaikan format Hybrid Animals setelah verifikasi ke
+  save ASLI (folder Slot_0 lengkap, 13 file): di ujung
+  setiap file ternyata ada satu string footer lagi (string
+  validator LoadFromBytes — pada save asli selalu kosong,
+  2 byte 0x0000) yang belum terbaca di v1.13.0, sehingga
+  file asli ditolak oleh parse ketat. Sekarang footer itu
+  dibaca dan ditulis kembali apa adanya.
+
+- Hasil verifikasi: ke-13 file asli (general, perks,
+  playerpos, global_quest_data, biome-map x4,
+  bandit-camp-map x4, ClumpedChunks x2) berhasil di-parse
+  dan rakit ulangnya BYTE-IDENTIK dengan file asli.
+
+# Hozin Tahu Bulat Save Tool v1.13.0
+
+- Game baru: Hybrid Animals (com.abstractsoft.hybridanimals)
+  — aplikasi kini membuka file save per slot dari folder
+  save game (file TANPA ekstensi, nama generik seperti
+  "general", "the_inventory", "perks", "playerpos", dst.),
+  dikenali otomatis dari ISI file, bukan nama.
+
+- Format ditemukan
+  dari decompile game
+  v200661: ternyata
+  TIDAK ada
+  enkripsi/kompresi —
+  game menulis
+  serialisasi
+  binernya mentah
+  langsung ke file,
+  terdiri dari
+  segmen-segmen
+  bernama yang
+  masing-masing
+  memuat kelompok
+  entri short,
+  string, dan long.
+
+- Semua entri dari semua segmen bisa diedit (kunci entri
+  ditampilkan sebagai hybrid/<segmen>/<kunci>, tipe nilai
+  dicatat di catatan entri). Parse KETAT (seluruh byte harus
+  habis terpakai persis) dan menyimpan diverifikasi dengan
+  parse ulang sebelum file disentuh (fail-closed); rakit
+  ulang tanpa edit byte-identik dengan file asli.
+
+- 6 test baru (total 133): HybridAnimalsSaveTest — parse
+  field terverifikasi dari sampel sintetis berformat Packet
+  asli, rakit ulang byte-identik, edit short/string/long
+  tersimpan, file rusak/versi salah/sisa byte ditolak,
+  nilai short di luar rentang ditolak, integrasi SaveFile.
+
+# Hozin Tahu Bulat Save Tool v1.12.0
+
+- Game baru: GTA San Andreas MOBILE (Android/iOS) — aplikasi
+  kini membuka file save GTASAsf*.b dari folder
+  Android/data/com.rockstargames.gtasa/files, dikenali otomatis
+  dari ISI file (magic "BLOCK" + checksum), bukan nama.
+
+- Formatnya biner
+  (bukan JSON seperti
+  game lain di
+  aplikasi ini),
+  terverifikasi dari
+  save asli +
+  dokumentasi format
+  GTASA: rangkaian
+  blok berawalan
+  "BLOCK", diakhiri
+  checksum. Game
+  menolak save bila
+  checksum salah,
+  jadi aplikasi
+  selalu menghitung
+  ulang checksum
+  setiap menyimpan —
+  dan menolak membuka
+  file yang
+  checksum/signature-nya
+  tidak cocok
+  (fail-closed).
+
+- Yang BISA diedit
+  (Block 15 / Player
+  data, dicari lewat
+  penanda struktur di
+  dalam file):
+  `gtaMoney` (uang —
+  nilai tampilan di
+  layar ikut
+  disinkronkan),
+  `gtaInfiniteRun`
+  (lari tak terbatas
+  0/1),
+  `gtaFastReload`
+  (isi peluru cepat
+  0/1),
+  `gtaFireproof`
+  (tahan api 0/1),
+  `gtaMaxArmor`
+  (armor maksimum
+  0..255). Info
+  read-only: nama
+  save + misi
+  terakhir (HEIST_9
+  pada save contoh).
+  Menyimpan =
+  menambal field pada
+  salinan byte asli
+  lalu memperbaiki
+  checksum; byte lain
+  tidak berubah
+  (rakit ulang tanpa
+  edit byte-identik
+  dengan file asli).
+
+- 7 label bahasa Indonesia baru (total 817).
+
+- 6 test baru (total 127): GtaSaSaveTest — parse field
+  terverifikasi dari sampel sintetis berstruktur save asli,
+  rakit ulang byte-identik, tambal uang + sinkron tampilan +
+  checksum valid, file rusak ditolak, flag tidak valid
+  ditolak, integrasi SaveFile (edit uang tersimpan, label
+  lengkap).
+
+# Hozin Tahu Bulat Save Tool v1.11.0
+
+- PC Simulator naik kelas: dari sekadar edit field, sekarang
+  aplikasi bisa MENAMBAH item dan men-SPAWN PC RAKITAN UTUH ke
+  dalam save .pc. Dua tombol baru ("+ Tambah Item PC" dan
+  "+ PC Rakitan Utuh") muncul otomatis saat file PC Simulator
+  dibuka.
+
+- Tambah Item: katalog 99 spawnId yang terverifikasi dari audit
+  Assembly-CSharp.dll + prefab game v1.8.3 — hanya item yang
+  prefab-nya ada di Resources game dengan nama == spawnId yang
+  ditawarkan (game me-load-nya dari save lewat
+  Resources.Load(spawnId)): case ATX/ITX + cover, monitor dalam
+  peti, meja, kursi, keyboard, mouse, laptop, headphone, VR,
+  dll. Item baru otomatis tertata rapi (auto-nata) berderet di
+  samping item terakhir, id unik, data {"glue": false} — pola
+  yang sama persis dengan item bawaan game. Komponen dalam
+  kardus generik (CPU/GPU/RAM/dll. sebagai kardus) TIDAK
+  ditawarkan: format isi kardusnya belum terverifikasi.
+
+- PC Rakitan Utuh: satu ketukan menambahkan 11 item yang sudah
+  terakit — Case ATX (Black) + motherboard ATX + CPU i5-8400 +
+  Cooler + RAM 8GB x2 + GTX 1070 + PSU 500W + SSD 512GB +
+  Cover kaca + Case Fan. Mekanismenya terbukti dari audit
+  Slot.SetComponent di Assembly-CSharp: komponen ditaruh di
+  pos = insertPos.TransformPoint(slotOffset) dengan rotasi
+  insertPos, lalu disambung Joint fisik — sambungan tidak
+  disimpan di save, game mendeteksinya ulang dari posisi saat
+  save dimuat. Jadi PC ditulis langsung terakit di posisi
+  slotnya (peta slot Case_ATX(Black) dan motherboard ATX
+  diekstrak dari prefab game), tanpa kardus dan tanpa sampah.
+  PC ditaruh di lantai yang sama di samping item terakhir.
+
+- Penambahan item
+  mengubah entri
+  itemData (rawValue
+  + editedText, pola
+  DetailActivity) —
+  tombol Simpan File
+  tetap menulis +
+  memverifikasi
+  seperti biasa
+  (decrypt ulang
+  harus cocok).
+
+- 6 test baru (total 121): PcSimulatorItemsTest — katalog 99
+  item terverifikasi (komponen kardus tidak termasuk), tambah
+  item menempel di samping item terakhir dengan id unik +
+  tertandai dirty, spawnId tak terverifikasi ditolak, PC
+  rakitan = 12 entri (1 lama + 11 baru) dengan posisi
+  case/motherboard/CPU sesuai nilai emas hasil audit, dan
+  hasil rakitan lolos simpan + parse ulang.
+
+# Hozin Tahu Bulat Save Tool v1.10.0
+
+- PC Simulator (com.Yiming.PC, Unity) ikut masuk: aplikasi kini
+  membuka file save game itu — file `.pc` dari folder saves game
+  (mis. `New_Scene_0.pc`) — dikenali otomatis dari ISI file,
+  bukan nama, tanpa pilih game manual.
+
+- Format .pc terbukti
+  dari REA APK 1.8.3:
+  seluruh isi file
+  adalah teks teracak
+  yang dibuka dengan
+  satu cara yang sama
+  untuk membuka dan
+  mengunci kembali.
+  Plaintext-nya dua
+  dokumen JSON
+  dipisah satu
+  newline: gameData
+  (coin, roomName,
+  playtime, dll.) +
+  content
+  (playerData,
+  itemData, scene).
+  Cara membukanya
+  berlaku umum untuk
+  game ini, tidak
+  terikat perangkat —
+  save bisa dibuka
+  dan di-edit di mana
+  saja. Terverifikasi
+  terhadap save asli:
+  buka utuh, kunci
+  ulang tanpa edit
+  byte-identik dengan
+  file asli.
+
+- Yang BISA diedit: semua 15 field top-level — `coin` (koin),
+  `roomName`, `playtime`, `temperature`, `gravity`, `hardcore`,
+  dll. dari gameData, plus `playerData` (posisi pemain),
+  `itemData` (daftar item terpasang — tambah item = tambah
+  entri di JSON ini), dan `scene` dari content — lengkap dengan
+  15 label bahasa Indonesia baru (total 810 label).
+
+- 9 test baru (total 115): PcSimulatorCryptoTest (file asli:
+  nilai gameData/content cocok + encrypt ulang byte-identik;
+  round-trip sintetis; deteksi menolak format lain) dan
+  PcSimulatorSaveFileTest (parse 15 entri dari dua dokumen,
+  label lengkap, rakit ulang byte-identik, edit coin tersimpan,
+  plaintext cacat ditolak).
+
+# Hozin Tahu Bulat Save Tool v1.9.0
+
+- Servis Jaya: Bengkel Simulator (Kolabtech Digital Solusi,
+  Godot + C#) ikut masuk: aplikasi kini membuka file save game
+  itu — file TEKS berawalan `SJE1:` (isi save yang diekspor/
+  dibagikan dari game, mis. `save_*.json`) — dikenali otomatis
+  dari ISI file, bukan nama, tanpa pilih game manual.
+
+- Format SJE1
+  terbukti dari REA
+  APK 0.1.4: berkas
+  teks terenkripsi
+  dengan pemeriksaan
+  keaslian isi; bahan
+  pembukanya berasal
+  dari game itu
+  sendiri dan TIDAK
+  terikat perangkat —
+  save bisa dibuka
+  dan di-edit di mana
+  saja. Isi yang
+  diubah tanpa bahan
+  pembuka yang benar
+  ditolak
+  game/aplikasi.
+  (Format cloud-sync
+  game — awalan
+  `JCL1:` — berbeda
+  dan tidak
+  didukung.)
+
+- Yang BISA diedit:
+  semua 20 field
+  top-level save —
+  `Money` (uang),
+  `Day`, `Level`,
+  `Xp`, `Reputation`,
+  `Minute`,
+  `NextTicketNo`,
+  `TotalIncome`, dst.
+  — lengkap dengan 20
+  label baru dari
+  nama field game itu
+  sendiri (total
+  label kini 795).
+  Simpan ulang persis
+  perilaku game,
+  verifikasi
+  buka-ulang di
+  memori sebelum file
+  ditulis + backup
+  `.bak`, seperti
+  game lain. Entri
+  yang tidak diedit
+  byte-identik di
+  plaintext (teks
+  nilai JSON
+  dipertahankan apa
+  adanya).
+
+- Test: 9 test baru (ServisJayaCryptoTest 4 + ServisJayaSaveFileTest
+  5; 1 di antaranya test file asli yang di-skip bila fixture tidak
+  ada, pola sama seperti Sniper) — total 106 test.
+
+- Selain itu tidak ada perubahan dari v1.8.2.
+
+# Hozin Tahu Bulat Save Tool v1.8.2
+
+- 2048 (Androbaby) 3.4 ikut masuk: aplikasi kini membuka file save
+  `view<N>.xml` game itu (N = 3, 4, 5, 6, 8; default `view4.xml`
+  untuk papan 4x4) — dikenali otomatis dari nama file, tanpa pilih
+  game manual. Mekanisme save-nya SharedPreferences XML plaintext
+  standar Android, TANPA enkripsi sama sekali (terbukti dari REA
+  APK 3.4: tidak ada `Cipher`/`EncryptedSharedPreferences` di kode
+  game, tidak ada library native, tidak ada save server-side).
+
+- Yang BISA diedit: tiap sel papan (`"<x> <y>"` = nilai tile,
+  0 = kosong) + sel undo (`"undo<x> <y>"`), `score`, `high score
+  temp` (skor tertinggi papan itu), `undo score`, `can undo`,
+  `game state` (0 main, 1 menang, 2 endless, 3 menang endless,
+  -1 kalah), `undo game state`, `width`/`height`. Semua label
+  terbukti dari kode game (`MainActivity.save()`/`load()` +
+  `MainGame`), bukan tebakan — termasuk label dinamis per sel
+  ("Tile di (x, y)"). `width`/`height` ditulis game tapi tidak
+  dibaca balik saat load, jadi mengubahnya saja tidak mengubah
+  ukuran papan. Kunci `"high score"` di default prefs adalah kode
+  mati game (tidak pernah dipakai v3.4) dan tidak disentuh.
+
+- 2048 TIDAK PUNYA kunci sesi/multiplayer — semua entri bisa
+  diedit. Simpan ulang rebuild lewat parser SharedPreferences XML
+  yang sama dengan ToE3: entri yang tidak diedit byte-identik,
+  verifikasi round-trip parse+build di memori + backup `.bak`,
+  seperti game lain. Preview read-only TETAP DILARANG — tidak
+  dikembalikan; `DetailPreviewBanTest` tetap hijau.
+
+- Test: 6 test baru `Game2048SaveFileTest` (parse 40 entri, label,
+  round-trip byte-identik, edit sel+skor+state lalu re-parse,
+  deteksi nama file, tolak file rusak) — total 97 test, 0 gagal.
+
+- Selain itu tidak ada perubahan dari v1.8.1.
+
+# Hozin Tahu Bulat Save Tool v1.8.1
+
+- Perintah user 27 Nov 2026: hapus peringatan merah + buka semua
+  kunci edit, untuk semua game.
+
+- Blok peringatan merah di daftar DIHAPUS TOTAL (ToE3, Citampi,
+  Sniper, dan baris info Pocong yang tampil di view yang sama) —
+  view peringatannya ikut dihapus dari layout.
+
+- Kunci ter-obfuscate Truckers of Europe 3 (6 kunci, nama + nilai
+  Base64) kini BISA DIEDIT sebagai nilai mentah; tampilan decode
+  Base64 (nama/nilai + info byte) tetap seperti dulu, TANPA label
+  arti (artinya belum terbukti — jangan ditebak). Perbaikan bug
+  laten v1.8.0: edit nilai string PlayerPrefs biasa dulu ditolak
+  "Teks bukan JSON yang valid" di detail view — sekarang string
+  boleh teks apa saja, angka/boolean tetap harus valid.
+
+- Audit semua game: Tahu Bulat, Food Truck, Citampi, Sniper 3D,
+  dan Pocong TIDAK PUNYA kunci read-only — semuanya sudah bisa
+  diedit. 8 kunci Pocong yang belum diketahui (2 "kemungkinan" +
+  6 "tidak diketahui") tampil mentah + bisa diedit, tanpa label.
+
+- TETAP TERKUNCI: kunci multiplayer/sesi ToE3 (`MultiPlayer-*`,
+  `MP_*`, `mpChat*`, `unity.*` — termasuk `unity.player_
+  sessionid` dan profil di `MP_ClientProfile`); flag `tampered`/
+  signer bersarang di dalam `MultiPlayer-RecentPlays` yang
+  terkunci. Alasan: session id bukan nilai game, dan flag tamper
+  hanya ada untuk mendeteksi edit.
+
+- Preview read-only TETAP DILARANG — tidak dikembalikan;
+  `DetailPreviewBanTest` tetap hijau.
+
+# Hozin Tahu Bulat Save Tool v1.8.0
+
+- Truckers of Europe 3 ikut masuk: aplikasi kini membuka file save
+  PlayerPrefs XML game itu (`com.WandaSoftware.TruckersofEurope3
+  .v2.playerprefs.xml`, v0.9.52) — dikenali otomatis dari isi file
+  (struktur `<map>`), tanpa pilih game manual. Format: XML
+  SharedPreferences (76 string + 58 int + 15 float = 149 entri di
+  save contoh); nilai string di-URL-encode gaya Android `Uri.encode`
+  (terverifikasi round-trip 76/76 string save asli + rebuild dari
+  nilai ter-decode byte-identik); string berisi JSON (truk, garasi,
+  roda) dibuka jadi field berlabel di editor seperti biasa. Entri
+  yang tidak diedit byte-identik (baris mentah asli dipakai apa
+  adanya); simpan ulang diverifikasi round-trip parse+build di
+  memori + backup `.bak`, seperti game lain.
+
+- Yang BISA diedit: kunci plaintext (truk, garasi, roda, koordinat,
+  angka-angka biasa). Label arti hanya dari nama key JSON game itu
+  sendiri (Brand/Merek, Model, Year/Tahun, Value/Nilai, ... — 28
+  label baru, total kini 768); arti field angka yang tidak jelas
+  tetap tanpa label.
+
+- Yang DIKUNCI (tidak
+  bisa diedit): 6
+  kunci ter-obfuscate
+  (nama + nilai
+  Base64; artinya
+  belum diketahui,
+  tampil mentah saja)
+  dan semua kunci
+  multiplayer/sesi
+  (`MultiPlayer-*`,
+  `MP_*`, `mpChat*`,
+  `unity.*` —
+  termasuk profil
+  level/xp/money/gold
+  di
+  `MP_ClientProfile`
+  dan flag
+  `tampered`/signer
+  di
+  `MultiPlayer-RecentPlays`).
+  Decode penuh 6
+  kunci itu butuh REA
+  APK (di luar scope
+  rilis ini).
+
+- Peringatan saat buka file ToE3 (seperti Citampi/Sniper): game
+  menyinkronkan profil ke server multiplayer + ada deteksi tamper —
+  nilai yang diubah bisa ke-flag / akun kena sanksi. JANGAN klaim
+  aman.
+
+- Cari di dalam detail DIPERBAIKI (perintah user 27 Nov 2026):
+  sebelumnya match di dalam grup yang tertutup (grup >10 anak mulai
+  tertutup) terhitung tapi lompat ke sana tidak terlihat — sekarang
+  lompat membuka dulu grup induknya sampai ke match, dan header grup
+  ikut bisa dicari (mis. cari "truk" lompat ke grupnya). Logika
+  match-nya murni di `DetailSearch` (test `DetailSearchTest`, 8
+  test). Preview read-only TETAP DILARANG — hasil cari mengarah ke
+  editor berlabel, bukan preview; `DetailPreviewBanTest` tetap hijau.
+
+- Selain itu tidak ada perubahan dari v1.7.2.
+
+# Hozin Tahu Bulat Save Tool v1.7.2
+
+- Detail view JADI EDITOR BERLABEL (perintah user 27 Nov 2026,
+  "Editor pakai nama asli (coin)"): bukan lagi editor JSON mentah.
+  Satu baris per field — label arti dari KeyLabels (mis. "Uang
+  (koin) (yhuefadefe)") + nilai yang bisa diedit; objek/array
+  nested bisa dibuka (▸/▾, grup >10 anak mulai tertutup); key yang
+  belum ada label tampil "key (Arti belum diketahui)" dan tetap bisa
+  diedit. Nilai yang diedit dipetakan balik ke key obfuscate aslinya
+  lalu simpan encrypt lagi pakai jalur yang sudah ada (verifikasi
+  encrypt→decrypt di memori + backup .bak); field yang tidak diedit
+  nilainya tetap sama persis. Perbaikan ikutannya: simpan tidak lagi
+  lewat JSONObject.toString() (bisa mengacak urutan key dan mengubah
+  penulisan angka) — teks compact hasil rakitan disimpan apa adanya.
+
+- Preview read-only DIHAPUS TOTAL untuk semua game: blok JSON
+  berlabel + daftar "Arti field di ..." sudah tidak ada — `ReadableNames`
+  (file + test lamanya), view `readableView`/`cabangRef`, dan editor
+  JSON mentah di detail ikut dihapus. DILARANG permanen (perintah user
+  27 Nov 2026 — fitur ini sudah pernah diminta hapus tapi muncul lagi
+  di v1.7.1): komentar larangan ada di `DetailActivity`, satu baris di
+  README, dan test regresi `DetailPreviewBanTest` (3 test) yang gagal
+  bila preview itu dihidupkan lagi. Yang dilarang adalah preview
+  read-only — editor berlabel di atas adalah penggantinya.
+
+- Logika editor baru di `LabeledEditor` (murni, tanpa Android):
+  parse preservasi teks mentah (lewat splitTopLevel), label
+  "Label (key)" / "key (Arti belum diketahui)", string-JSON
+  terbungkus dibuka satu lapis dan dibungkus lagi saat rebuild.
+  Test: `LabeledEditorTest` (8 test: label cabang dari screenshot
+  user, koin, round-trip byte-sama, edit balik ke key obfuscate,
+  string-JSON terbungkus, teks biasa) + `DetailPreviewBanTest`.
+
+- Daftar utama tidak berubah — label tetap jadi subtitle di sana.
+
+- Selain itu tidak ada perubahan dari v1.7.1.
+
+# Hozin Tahu Bulat Save Tool v1.7.1
+
+- Label arti field Pocong Outbreak lengkap: 48 dari 56 field kini
+  berlabel (dari 18 di v1.7.0) — hasil analisis kode
+  libnative-lib.so 1.6.3.6, bukan tebakan: tiap key dilacak ke
+  getter/setter bernama di `GameData` (mis. `getUang`,
+  `addDiamonds`, `getEnergy`, `getDayNumber`, `getNoStage`).
+  Koreksi penting dari analisis: koin = `yhuefadefe` ("120") dan
+  diamond = `ukesfhidas` ("50") — dugaan v1 (`auhfenyefs` = koin,
+  `akfbnefes` = diamond) terbantahkan kode: `auhfenyefs` ternyata
+  elapsed realtime saat save, `akfbnefes` total detik bermain.
+  Juga: "1.7.0.1" di save adalah versi data save (bukan versi
+  aplikasi — aplikasi terpasang 1.6.3.6), dan `aufheidkds` adalah
+  timestamp regen energy berikutnya. Banner di aplikasi kini
+  "48 field sudah berlabel"; 2 field "kemungkinan" (`auhfbasss`,
+  `sunbktti`) dan 6 yang belum diketahui (`afnueafhis`,
+  `uabfeyafh2..6`) tetap tampil mentah tanpa label. Test: label
+  baru dikunci di `PocongCryptoTest` (48 label + 8 tanpa label).
+
+- Crypto Tahu
+  Bulat/Food
+  Truck/Citampi/Sniper
+  dan CI/workflow
+  tidak berubah dari
+  v1.7.0.
+
+# Hozin Tahu Bulat Save Tool v1.7.0
+
+- Pocong Outbreak
+  ikut masuk:
+  aplikasi kini
+  membuka file save
+  `save_data_beta.owndata`
+  dan
+  `save_data_rilis.owndata`
+  Pocong Outbreak /
+  Pocong Buster King
+  (1.6.3.6/code 43) —
+  dikenali otomatis
+  dari nama file,
+  tanpa pilih game
+  manual. Mekanisme
+  save-nya skema yang
+  sama seperti Tahu
+  Bulat/Food Truck;
+  plaintext JSON
+  compact 56 key;
+  entri yang tidak
+  diedit
+  byte-identik;
+  verifikasi
+  buka/kunci ulang di
+  memori sebelum
+  tulis + backup
+  `.bak`, seperti
+  game lain. Game ini
+  single-player
+  offline (tidak ada
+  lawan manusia),
+  jadi tidak ada
+  peringatan
+  sinkronisasi
+  server. Diuji dari
+  save asli game
+  **1.7.0.1** (lebih
+  baru dari APK yang
+  di-REA 1.6.3.6) —
+  round-trip save
+  asli byte-identik.
+
+- Pemetaan arti field Pocong (dari save asli, bukan tebakan): 18 field
+  "yakin" berlabel di aplikasi (versi, bahasa, tanggal, ID pemain,
+  senjata aktif + daftar senjata, slot equipment, chest, rekor level
+  + bintang, misi, progres level, dsb.). Field "kemungkinan"
+  (uang/diamond) dan yang belum diketahui tampil mentah tanpa label —
+  TIDAK ADA arti field yang ditebak di rilis ini. Tampilan "nama
+  arti" di halaman detail dimatikan khusus untuk Pocong (seperti
+  Sniper) supaya tidak menampilkan "(Arti belum diketahui)" di setiap
+  key, dan ID pemain disamarkan di daftar. Save lama yang belum
+  terenkripsi (instalasi lama, plaintext JSON) belum didukung.
+
+- Crypto Tahu
+  Bulat/Food
+  Truck/Citampi/Sniper
+  dan CI/workflow
+  tidak berubah dari
+  v1.6.1.
+
+# Hozin Tahu Bulat Save Tool v1.6.1
+
+- Perbaikan simpan
+  Sniper 3D: di
+  v1.6.0, SIMPAN
+  selalu gagal
+  "Verifikasi encrypt
+  gagal" setelah edit
+  — verifikasi lama
+  membandingkan teks
+  JSON hasil buka
+  dengan dokumen
+  rakitan Kotlin,
+  padahal dua perakit
+  JSON bisa memformat
+  angka yang sama
+  secara berbeda
+  (mis. 0.000001 vs
+  1e-6). Verifikasi
+  Sniper kini
+  membandingkan byte
+  file hasil
+  kunci-ulang
+  (deterministik,
+  dokumen yang sama
+  -> file
+  byte-identik), jadi
+  perbedaan format
+  JSON tidak lagi
+  relevan. Verifikasi
+  Tahu Bulat, Food
+  Truck, dan Citampi
+  tidak berubah.
+
+- Layar detail Sniper 3D lebih bersih: tampilan "nama arti" dan
+  daftar "Arti field" dihilangkan khusus untuk entri Sniper — kunci
+  Sniper sudah plaintext Inggris tanpa label, jadi keduanya cuma
+  menampilkan "(Arti belum diketahui)" di setiap key. Game lain
+  tetap menampilkan mode nama arti seperti sebelumnya.
+
+# Hozin Tahu Bulat Save Tool v1.6.0
+
+- Sniper 3D ikut masuk: aplikasi kini membuka file save `.bin`
+  Sniper 3D (7.17.1/code 34473) — dikenali otomatis dari magic
+  `FSD1` di isi file, tanpa pilih game manual.
+
+- Mekanisme save
+  Sniper 3D: berkas
+  terenkripsi yang
+  bahan pembukanya
+  dihitung dari Guid
+  pemain (userId).
+  Saat membuka file
+  Sniper, aplikasi
+  meminta Guid pemain
+  (32 karakter hex,
+  boleh pakai tanda
+  -) — Guid tersimpan
+  per-file (dikunci
+  hash byte file)
+  supaya tidak
+  ditanya ulang untuk
+  file yang sama.
+  Guid salah ditolak
+  dengan pesan jelas,
+  bukan crash.
+
+- Peringatan saat buka file Sniper: game memakai Play Integrity +
+  ban server-side, nilai yang diubah bisa ke-flag saat save
+  tersinkron online.
+
+- Kunci Sniper sudah plaintext bahasa Inggris (UserProfile,
+  GearManager, Store, ...) jadi tidak perlu label/deskripsi seperti
+  Tahu Bulat.
+
+- Pengaman Sniper
+  jalan di pustaka
+  native seperti game
+  lain; hasil
+  buka/kunci
+  terverifikasi
+  byte-per-byte
+  terhadap file save
+  asli. Crypto Tahu
+  Bulat/Food
+  Truck/Citampi dan
+  CI/workflow tidak
+  berubah dari
+  v1.5.0.
+
+# Hozin Tahu Bulat Save Tool v1.5.0
+
+- Pengaman save (Tahu
+  Bulat/Food Truck,
+  Citampi,
+  System.Random .NET
+  Core) kini jalan di
+  pustaka native, UI
+  tetap Kotlin. Cara
+  pakai aplikasi
+  tidak berubah sama
+  sekali.
+
+- Hasil decrypt dan encrypt sama persis seperti sebelumnya, sudah diverifikasi byte-per-byte terhadap file save asli ketiga game.
+
+- APK rilis naik
+  sekitar 350 KB
+  dibanding v1.4.0
+  (2,91 MB dari 2,56
+  MB) karena ada
+  pustaka native di
+  dalamnya.
+
+# Hozin Tahu Bulat Save Tool v1.4.0
+
+- Draf autosave di
+  halaman detail:
+  setiap perubahan
+  teks editor
+  otomatis tersimpan
+  sebagai draf
+  (debounce ~1 detik,
+  plus saat aplikasi
+  dijeda) ke
+  penyimpanan
+  internal aplikasi.
+  Kalau aplikasi
+  tertutup mendadak
+  atau HP mati
+  kehabisan baterai
+  di tengah edit,
+  draf tetap ada.
+  Draf dikunci ke
+  file sumber (nama
+  file + hash byte
+  aslinya) dan key
+  entri — buka file
+  yang sama
+  memulihkan drafnya,
+  file lain tidak
+  kecampur. Saat buka
+  entri yang punya
+  draf, muncul
+  pilihan Pulihkan /
+  Buang. Draf TIDAK
+  PERNAH menimpa file
+  asli; file asli
+  hanya berubah lewat
+  Simpan di daftar
+  (tetap dengan
+  verifikasi
+  buka/kunci ulang +
+  backup .bak). Draf
+  terhapus otomatis
+  setelah Simpan
+  berhasil atau
+  setelah dipilih
+  Buang.
+
+- Cari di dalam detail: kolom cari di atas editor untuk mencari teks
+  di dalam JSON — mencakup editor mentah dan tampilan nama arti —
+  dengan tombol sebelum/berikut, hitungan match ("3 dari 12"),
+  lompat + highlight ke hasil aktif (match aktif beda warna).
+
+- Pengaman save Tahu
+  Bulat/Food
+  Truck/Citampi,
+  keystore, signing,
+  dan CI/workflow
+  tidak berubah dari
+  v1.3.0.
+
+# Hozin Tahu Bulat Save Tool v1.3.0
+
+- Cinta di Citampi ikut masuk: aplikasi kini membuka file save `.sav`
+  Citampi Stories (1.87.5/code 667) — tanpa pilih game manual, game
+  dikenali otomatis dari nama file (`.sav` → Citampi; `.owndata`/`.own`
+  → Tahu Bulat; `Datadata`/`Configdata`/dst. → Food Truck).
+
+- Mekanisme save
+  Citampi
+  (`IkaanDataFormat`):
+  isi berkas
+  terenkripsi dengan
+  bahan pembuka acak
+  per file yang
+  tersimpan di dalam
+  file itu sendiri —
+  tidak ada bahan
+  pembuka hardcoded.
+  Simpan ulang
+  memakai bahan
+  pembuka ASLI dari
+  file; entri yang
+  tidak diedit
+  byte-identik;
+  verifikasi
+  buka/kunci ulang di
+  memori sebelum
+  tulis + backup
+  `.bak`, seperti
+  game lain.
+
+- Peringatan saat buka file Citampi: game memvalidasi save di server,
+  nilai yang diubah bisa ke-flag saat save tersinkron online.
+
+- Deskripsi (label mudah dibaca) untuk 376 key top-level Citampi:
+  mis. `MONEY` = "Uang", `BANK_MONEY_SAVING` = "Tabungan bank",
+  `PLAYER_NAME` = "Nama pemain". Key yang artinya tidak jelas tetap
+  "Arti belum diketahui" (jujur, tidak ditebak). Total label kini 692.
+
+- Mode tampil "nama arti" di halaman detail: JSON entri dirender
+  dengan key diganti "Label (kode_asli)" — mis. "Uang di cabang
+  (dqjliddsa)" — rekursif ke objek/array bersarang. Hanya tampilan:
+  Simpan tetap menulis JSON berkode asli, satu lapis enkripsi sesuai
+  format game.
+
+- Pengaman save Tahu
+  Bulat/Food Truck,
+  keystore, signing,
+  dan CI/workflow
+  tidak berubah dari
+  v1.2.0.
