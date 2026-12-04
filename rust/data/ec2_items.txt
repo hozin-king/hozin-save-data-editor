@@ -1,0 +1,573 @@
+# Katalog item Epic Conquest 2 v3.2.1 - diekstrak dari aset game.
+# Format: id<TAB>nama<TAB>kategori<TAB>eksklusif(0/1)<TAB>rarity dasar
+# Kategori mengikuti kunci save asli: equipments/materials/consumables/keys/runes/pets.
+bath_hair_amy	Bath Hair (Amy)	equipments	1	3
+bathsuit_amy	Bath Body (Amy)	equipments	1	3
+bathsuit_claris	Bath Body (Claris)	equipments	1	3
+bathsuit_edna	Bath Body (Edna)	equipments	1	3
+bathsuit_louisa	Bath Body (Louisa)	equipments	1	3
+casual_body_chase	Casual Body (Chase)	equipments	1	2
+casual_body_claris	Casual Body (Claris)	equipments	1	2
+casual_hair_chase	Casual Hair (Chase)	equipments	1	2
+casual_hair_claris	Casual Hair (Claris)	equipments	1	2
+casual_profile_chase	Casual Profile (Chase)	equipments	1	2
+casual_profile_claris	Casual Profile (Claris)	equipments	1	2
+commoner_body_claris	Commoner Body (Claris)	equipments	1	0
+consum_aconite	MP_AconiteExtract	consumables	0	0
+consum_antidote	Cure Antidote	consumables	0	0
+consum_apple	HP_Apple	consumables	0	0
+consum_arwana	Arwana	consumables	0	0
+consum_atkpot	Attack Potion	consumables	0	0
+consum_bandage	Cure Bandage	consumables	0	0
+consum_chickensteak	Food_ChickenSteak	consumables	0	0
+consum_crtpot	Crit Potion	consumables	0	0
+consum_erespot	ERES Potion	consumables	0	0
+consum_erespothyper	ERES Hyper Potion	consumables	0	0
+consum_fishskewer	Food_FishSkewer	consumables	0	0
+consum_gurami	Gurami	consumables	0	0
+consum_herb	HP_Herb	consumables	0	0
+consum_honey	MP_Honey	consumables	0	0
+consum_hp_l	Health Potion (L)	consumables	0	0
+consum_hp_m	Health Potion (M)	consumables	0	0
+consum_hp_s	Health Potion (S)	consumables	0	0
+consum_hp_xl	Health Potion (XL)	consumables	0	0
+consum_iceshroom	Status Iceshroom	consumables	0	0
+consum_jerky	Food_Jerky	consumables	0	0
+consum_lavshroom	Status Lavshroom	consumables	0	0
+consum_lele	lele	consumables	0	1
+consum_meatskewer	Food_MeatSkewer	consumables	0	0
+consum_meatsteak	Food_MeatSteak	consumables	0	0
+consum_mp_l	Mana Potion (L)	consumables	0	0
+consum_mp_m	Mana Potion (M)	consumables	0	0
+consum_mp_s	Mana Potion (S)	consumables	0	0
+consum_mp_xl	Mana Potion (XL)	consumables	0	0
+consum_onigiri	Food_Onigiri	consumables	0	0
+consum_patin	Patin	consumables	0	0
+consum_poisonshroom	Status Poisonshroom	consumables	0	0
+consum_pricklypear	HP_PricklyPear	consumables	0	0
+consum_remedy	Cure Remedy	consumables	0	0
+consum_roastfish	Food_RoastedFish	consumables	0	0
+consum_sandwich	Food_Sandwich	consumables	0	0
+consum_sunny	Food_MagicalSunnyEgg	consumables	0	0
+consum_tawes	Tawes	consumables	0	1
+consum_telurgulung	Food_TelurGulung	consumables	0	0
+consum_wader	Wader	consumables	0	1
+croven_body	Croven Body (Claris)	equipments	1	2
+croven_body_alaster	Croven Body (Alaster)	equipments	1	0
+croven_body_amy	Croven Body (Amy)	equipments	1	2
+croven_body_ch	Croven Body (Chase)	equipments	1	2
+croven_body_edna	Croven Body (Edna)	equipments	1	0
+croven_body_elze	Croven Body (Elze)	equipments	1	2
+croven_body_louisa	Croven Body (Louisa)	equipments	1	2
+croven_body_zerav	Croven Body (Zerav)	equipments	1	0
+croven_coat_zerav	Croven Coat (Zerav)	equipments	1	2
+croven_gun	Croven Gun (Chase)	equipments	1	2
+croven_hair	Croven Hair (Claris)	equipments	1	2
+croven_hair_alaster	Croven Hair (Alaster)	equipments	1	2
+croven_hair_amy	Croven Hair (Amy)	equipments	1	2
+croven_hair_ch	Croven Hair (Chase)	equipments	1	2
+croven_hair_edna	Croven Hair (Edna)	equipments	1	0
+croven_hair_elze	Croven Hair (Elze)	equipments	1	0
+croven_hair_louisa	Croven Hair (Louisa)	equipments	1	2
+croven_hair_zerav	Croven Hair (Zerav)	equipments	1	2
+croven_mask	Croven Mask (Claris)	equipments	1	0
+croven_mask_alaster	Croven Mask (Alaster)	equipments	1	0
+croven_mask_amy	Croven Mask (Amy)	equipments	1	2
+croven_mask_ch	Croven Mask (Chase)	equipments	1	0
+croven_mask_edna	Croven Mask (Edna)	equipments	1	0
+croven_mask_elze	Croven Mask (Elze)	equipments	1	0
+croven_mask_louisa	Croven Mask (Louisa)	equipments	1	0
+croven_mask_zerav	Croven Mask (Zerav)	equipments	1	2
+croven_sword	Croven Sword (Claris)	equipments	1	2
+croven_weapon_alaster	Croven SnS (Alaster)	equipments	1	2
+croven_weapon_amy	Croven Gauntlet (Amy)	equipments	1	2
+croven_weapon_edna	Croven Catalyst (Edna)	equipments	1	2
+croven_weapon_elze	Croven Spear (Elze)	equipments	1	2
+croven_weapon_louisa	Croven Bow (Louisa)	equipments	1	2
+croven_weapon_zerav	Croven Scythe (Zerav)	equipments	1	2
+croven_wing	Croven Wing (Claris)	equipments	1	0
+croven_wing_alaster	Croven Wing (Alaster)	equipments	1	0
+croven_wing_amy	Croven Wing (Amy)	equipments	1	2
+croven_wing_ch	Croven Wing (Chase)	equipments	1	0
+croven_wing_edna	Croven Wing (Edna)	equipments	1	0
+croven_wing_elze	Croven Wing (Elze)	equipments	1	0
+croven_wing_louisa	Croven Wing (Louisa)	equipments	1	0
+croven_wing_zerav	Croven Wing (Zerav)	equipments	1	2
+dark_armor_chase	Dark Armor (Chase)	equipments	1	2
+dark_armor_claris	Dark Armor (Claris)	equipments	1	0
+dark_aura_claris	Dark Aura (Claris)	equipments	1	3
+dark_blaster_chase	Dark Blaster (Chase)	equipments	1	2
+dark_body_chase	Dark Body (Chase)	equipments	1	2
+dark_body_claris	Dark Body (Claris)	equipments	1	3
+dark_cape_chase	Dark Cape (Chase)	equipments	1	2
+dark_face_claris	Dark Face (Claris)	equipments	1	0
+dark_hair_chase	Dark Hair (Chase)	equipments	1	2
+dark_hair_claris	Dark Hair (Claris)	equipments	1	3
+dark_headgear_chase	Dark Mask (Chase)	equipments	1	2
+dark_headgear_claris	Dark HeadGear (Claris)	equipments	1	3
+dark_weapon_chase	Dark Gun (Chase)	equipments	1	2
+dark_weapon_claris	Dark Sword (Claris)	equipments	1	3
+default_alaster_hair	Default Hair (Alaster)	equipments	0	0
+default_alaster_suit	Default Body (Alaster)	equipments	0	0
+default_alaster_weapon	Default SnS (Alaster)	equipments	0	0
+default_amy_hair	Default Hair (Amy)	equipments	0	0
+default_amy_suit	Default Body (Amy)	equipments	0	2
+default_amy_weapon	Default Gauntlet (Amy)	equipments	0	0
+default_chase_hair	Default Hair (Chase)	equipments	0	0
+default_chase_suit	Default Body (Chase)	equipments	0	2
+default_chase_weapon	Default Gun (Chase)	equipments	0	0
+default_claris_hair	Default Hair (Claris)	equipments	0	0
+default_claris_suit	Default Body (Claris)	equipments	0	0
+default_claris_weapon	Default Sword (Claris)	equipments	0	0
+default_edna_hair	Default Hair (Edna)	equipments	0	0
+default_edna_suit	Default Body (Edna)	equipments	0	2
+default_edna_weapon	Default Catalyst (Edna)	equipments	0	0
+default_elze_hair	Default Hair (Elze)	equipments	0	0
+default_elze_suit	Default Body (Elze)	equipments	0	2
+default_elze_weapon	Default Spear (Elze)	equipments	0	0
+default_louisa_hair	Default Hair (Louisa)	equipments	0	0
+default_louisa_suit	Default Body (Louisa)	equipments	0	2
+default_louisa_weapon	Default Bow (Louisa)	equipments	0	0
+default_zerav_hair	Default Hair (Zerav)	equipments	0	0
+default_zerav_hair_hooded	Default Hair (Zerav) Hoodie	equipments	0	0
+default_zerav_suit	Default Body (Zerav)	equipments	0	0
+default_zerav_weapon	Default Scythe (Zerav)	equipments	0	0
+eq_01_accu	01_Accuracy	equipments	0	0
+eq_01_armor	01_Armor	equipments	0	0
+eq_01_aspd	01_Aspd	equipments	0	0
+eq_01_batk	01_BasicAtk	equipments	0	0
+eq_01_bow	01_Bow	equipments	0	0
+eq_01_bracostr	01_Vengeance_BraceletOfStrength	equipments	0	2
+eq_01_catalyst	01_Catalyst	equipments	0	0
+eq_01_cdr	01_Cooldown	equipments	0	0
+eq_01_champbelt	01_Vengeance_ChampionsBelt	equipments	0	2
+eq_01_consplus	01_ConsumePlus	equipments	0	0
+eq_01_crit	01_Crit	equipments	0	0
+eq_01_critdmg	01_CritDmg	equipments	0	0
+eq_01_demontail	01_DemonicCurse_DemonTail	equipments	0	0
+eq_01_eres	01_EleRes	equipments	0	0
+eq_01_eva	01_Evasion	equipments	0	0
+eq_01_fist	01_Fist	equipments	0	0
+eq_01_glove	01_Gauntlet	equipments	0	0
+eq_01_gun	01_Gun	equipments	0	0
+eq_01_head	01_Helmet	equipments	0	0
+eq_01_hp	01_Hp	equipments	0	0
+eq_01_jadeearring	01_DemonicCurse_JadeEarring	equipments	0	0
+eq_01_managain	01_ManaGain	equipments	0	0
+eq_01_mardukhorn	01_DemonicVigor_TopazEarring	equipments	0	2
+eq_01_mardukleg	01_DemonicVigor_Greaves	equipments	0	1
+eq_01_mardukpad	01_DemonicVigor_StygianEpaulette	equipments	0	2
+eq_01_marlenehand	01_DemonicCurse_Armguard	equipments	0	1
+eq_01_minoax	01_Vengeance_MinoAx	equipments	0	1
+eq_01_mpred	01_MpCost	equipments	0	0
+eq_01_orbdes	01_DemonicCurse_OrbOfDestruction	equipments	0	0
+eq_01_orbwrath	01_DemonicVigor_OrbOfWrath	equipments	0	2
+eq_01_pres	01_PhyRes	equipments	0	0
+eq_01_rec	01_Recovery	equipments	0	0
+eq_01_satk	01_SkillAtk	equipments	0	0
+eq_01_scythe	01_Scythe	equipments	0	0
+eq_01_shoes	01_Shoes	equipments	0	0
+eq_01_sns	01_SnS	equipments	0	0
+eq_01_spear	01_Spear	equipments	0	0
+eq_01_special	01_Special	equipments	0	0
+eq_01_spregen	01_SpRegen	equipments	0	0
+eq_01_sword	01_Sword	equipments	0	0
+eq_01_vitnecklace	01_Vengeance_VitalityNecklace	equipments	0	2
+eq_02_armor	02_Armor	equipments	0	0
+eq_02_bow	02_Bow	equipments	0	0
+eq_02_catalyst	02_Catalyst	equipments	0	0
+eq_02_fist	02_Fist	equipments	0	0
+eq_02_glove	02_Gauntlet	equipments	0	0
+eq_02_gun	02_Gun	equipments	0	0
+eq_02_head	02_Helmet	equipments	0	0
+eq_02_scythe	02_Scythe	equipments	0	0
+eq_02_shoes	02_Shoes	equipments	0	0
+eq_02_sns	02_Sns	equipments	0	0
+eq_02_spear	02_Spear	equipments	0	0
+eq_02_sword	02_Sword	equipments	0	0
+eq_03_armor	03_Armor	equipments	0	0
+eq_03_bow	03_Bow	equipments	0	0
+eq_03_catalyst	03_Catalyst	equipments	0	0
+eq_03_fist	03_Fist	equipments	0	0
+eq_03_glove	03_Gauntlet	equipments	0	0
+eq_03_gun	03_Gun	equipments	0	0
+eq_03_head	03_Helmet	equipments	0	0
+eq_03_scythe	03_Scythe	equipments	0	0
+eq_03_shoes	03_Shoes	equipments	0	0
+eq_03_sns	03_Sns	equipments	0	0
+eq_03_spear	03_Spear	equipments	0	0
+eq_03_sword	03_Sword	equipments	0	0
+eq_04_armor	04_Armor	equipments	0	0
+eq_04_bow	04_Bow	equipments	0	0
+eq_04_catalyst	04_Catalyst	equipments	0	0
+eq_04_fist	04_Fist	equipments	0	0
+eq_04_glove	04_Gauntlet	equipments	0	0
+eq_04_gun	04_Gun	equipments	0	0
+eq_04_head	04_Helmet	equipments	0	0
+eq_04_scythe	04_Scythe	equipments	0	0
+eq_04_shoes	04_Shoes	equipments	0	0
+eq_04_sns	04_Sns	equipments	0	0
+eq_04_spear	04_Spear	equipments	0	0
+eq_04_sword	04_Sword	equipments	0	0
+eq_abyssal_gale_armor	Abyssal_Gale_Armor	equipments	1	4
+eq_abyssal_gale_bow	Abyssal_Gale_Bow	equipments	1	4
+eq_abyssal_gale_catalyst	Abyssal_Gale_Catalyst	equipments	1	4
+eq_abyssal_gale_fist	Abyssal_Gale_Fist	equipments	1	4
+eq_abyssal_gale_glove	Abyssal_Gale_Gauntlet	equipments	1	4
+eq_abyssal_gale_gun	Abyssal_Gale_Gun	equipments	1	4
+eq_abyssal_gale_head	Abyssal_Gale_Helmet	equipments	1	4
+eq_abyssal_gale_scythe	Abyssal_Gale_Scythe	equipments	1	4
+eq_abyssal_gale_shoes	Abyssal_Gale_Shoes	equipments	1	4
+eq_abyssal_gale_sns	Abyssal_Gale_Sns	equipments	1	4
+eq_abyssal_gale_spear	Abyssal_Gale_Spear	equipments	1	4
+eq_abyssal_gale_sword	Abyssal_Gale_Sword	equipments	1	4
+eq_abyssal_glacial_armor	Abyssal_Glacial_Armor	equipments	1	4
+eq_abyssal_glacial_bow	Abyssal_Glacial_Bow	equipments	1	4
+eq_abyssal_glacial_catalyst	Abyssal_Glacial_Catalyst	equipments	1	4
+eq_abyssal_glacial_fist	Abyssal_Glacial_Fist	equipments	1	4
+eq_abyssal_glacial_glove	Abyssal_Glacial_Gauntlet	equipments	1	4
+eq_abyssal_glacial_gun	Abyssal_Glacial_Gun	equipments	1	4
+eq_abyssal_glacial_head	Abyssal_Glacial_Helmet	equipments	1	4
+eq_abyssal_glacial_scythe	Abyssal_Glacial_Scythe	equipments	1	4
+eq_abyssal_glacial_shoes	Abyssal_Glacial_Shoes	equipments	1	4
+eq_abyssal_glacial_sns	Abyssal_Glacial_Sns	equipments	1	4
+eq_abyssal_glacial_spear	Abyssal_Glacial_Spear	equipments	1	4
+eq_abyssal_glacial_sword	Abyssal_Glacial_Sword	equipments	1	4
+eq_abyssal_inferno_armor	Abyssal_Inferno_Armor	equipments	1	4
+eq_abyssal_inferno_bow	Abyssal_Inferno_Bow	equipments	1	4
+eq_abyssal_inferno_catalyst	Abyssal_Inferno_Catalyst	equipments	1	4
+eq_abyssal_inferno_fist	Abyssal_Inferno_Fist	equipments	1	4
+eq_abyssal_inferno_glove	Abyssal_Inferno_Gauntlet	equipments	1	4
+eq_abyssal_inferno_gun	Abyssal_Inferno_Gun	equipments	1	4
+eq_abyssal_inferno_head	Abyssal_Inferno_Helmet	equipments	1	4
+eq_abyssal_inferno_scythe	Abyssal_Inferno_Scythe	equipments	1	4
+eq_abyssal_inferno_shoes	Abyssal_Inferno_Shoes	equipments	1	4
+eq_abyssal_inferno_sns	Abyssal_Inferno_Sns	equipments	1	4
+eq_abyssal_inferno_spear	Abyssal_Inferno_Spear	equipments	1	4
+eq_abyssal_inferno_sword	Abyssal_Inferno_Sword	equipments	1	4
+eq_abyssal_void_armor	Abyssal_Void_Armor	equipments	1	4
+eq_abyssal_void_bow	Abyssal_Void_Bow	equipments	1	4
+eq_abyssal_void_catalyst	Abyssal_Void_Catalyst	equipments	1	4
+eq_abyssal_void_fist	Abyssal_Void_Fist	equipments	1	4
+eq_abyssal_void_glove	Abyssal_Void_Gauntlet	equipments	1	4
+eq_abyssal_void_gun	Abyssal_Void_Gun	equipments	1	4
+eq_abyssal_void_head	Abyssal_Void_Helmet	equipments	1	4
+eq_abyssal_void_scythe	Abyssal_Void_Scythe	equipments	1	4
+eq_abyssal_void_shoes	Abyssal_Void_Shoes	equipments	1	4
+eq_abyssal_void_sns	Abyssal_Void_Sns	equipments	1	4
+eq_abyssal_void_spear	Abyssal_Void_Spear	equipments	1	4
+eq_abyssal_void_sword	Abyssal_Void_Sword	equipments	1	4
+eq_bogcalibur	Bogcalibur	equipments	0	3
+eq_gale_armor	Gale_Armor	equipments	0	0
+eq_gale_bow	Gale_Bow	equipments	0	3
+eq_gale_catalyst	Gale_Catalyst	equipments	0	0
+eq_gale_fist	Gale_Fist	equipments	0	0
+eq_gale_glove	Gale_Gauntlet	equipments	0	3
+eq_gale_gun	Gale_Gun	equipments	0	3
+eq_gale_head	Gale_Helmet	equipments	0	3
+eq_gale_scythe	Gale_Scythe	equipments	0	3
+eq_gale_shoes	Gale_Shoes	equipments	0	3
+eq_gale_sns	Gale_Sns	equipments	0	3
+eq_gale_spear	Gale_Spear	equipments	0	3
+eq_gale_sword	Gale_Sword	equipments	0	3
+eq_glacial_armor	Glacial_Armor	equipments	0	3
+eq_glacial_bow	Glacial_Bow	equipments	0	3
+eq_glacial_catalyst	Glacial_Catalyst	equipments	0	3
+eq_glacial_fist	Glacial_Fist	equipments	0	3
+eq_glacial_glove	Glacial_Gauntlet	equipments	0	3
+eq_glacial_gun	Glacial_Gun	equipments	0	3
+eq_glacial_head	Glacial_Helmet	equipments	0	3
+eq_glacial_scythe	Glacial_Scythe	equipments	0	3
+eq_glacial_shoes	Glacial_Shoes	equipments	0	3
+eq_glacial_sns	Glacial_Sns	equipments	0	3
+eq_glacial_spear	Glacial_Spear	equipments	0	3
+eq_glacial_sword	Glacial_Sword	equipments	0	3
+eq_inferno_armor	Inferno_Armor	equipments	0	3
+eq_inferno_bow	Inferno_Bow	equipments	0	3
+eq_inferno_catalyst	Inferno_Catalyst	equipments	0	3
+eq_inferno_fist	Inferno_Fist	equipments	0	3
+eq_inferno_glove	Inferno_Gauntlet	equipments	0	3
+eq_inferno_gun	Inferno_Gun	equipments	0	3
+eq_inferno_head	Inferno_Helmet	equipments	0	3
+eq_inferno_scythe	Inferno_Scythe	equipments	0	3
+eq_inferno_shoes	Inferno_Shoes	equipments	0	3
+eq_inferno_sns	Inferno_Sns	equipments	0	3
+eq_inferno_spear	Inferno_Spear	equipments	0	3
+eq_inferno_sword	Inferno_Sword	equipments	0	3
+eq_void_armor	Void_Armor	equipments	0	0
+eq_void_bow	Void_Bow	equipments	0	3
+eq_void_catalyst	Void_Catalyst	equipments	0	0
+eq_void_fist	Void_Fist	equipments	0	0
+eq_void_glove	Void_Gauntlet	equipments	0	3
+eq_void_gun	Void_Gun	equipments	0	3
+eq_void_head	Void_Helmet	equipments	0	3
+eq_void_scythe	Void_Scythe	equipments	0	3
+eq_void_shoes	Void_Shoes	equipments	0	3
+eq_void_sns	Void_Sns	equipments	0	3
+eq_void_spear	Void_Spear	equipments	0	3
+eq_void_sword	Void_Sword	equipments	0	3
+exp_potion	EXP_Potion	materials	0	2
+grimoire_potion	Skill_Potion	keys	0	0
+halloween_body_amy	Halloween Body (Amy)	equipments	1	2
+halloween_body_chase	Halloween Body (Chase)	equipments	1	2
+halloween_body_claris	Halloween Body (Claris)	equipments	1	2
+halloween_cape_chase	Halloween Cape (Chase)	equipments	1	2
+halloween_face_amy	Halloween Face (Amy)	equipments	1	2
+halloween_hat_claris	Halloween Hat (Claris)	equipments	1	2
+halloween_profile_amy	Halloween Profile (Amy)	equipments	1	2
+halloween_profile_chase	Halloween Profile (Chase)	equipments	1	2
+halloween_profile_claris	Halloween Profile (Claris)	equipments	1	2
+house_edna_hair	House Hair (Edna)	equipments	1	2
+house_edna_kupluk	House Kupluk (Edna)	equipments	1	2
+house_edna_suit	House Body (Edna)	equipments	1	2
+key_acc_selector	Selector_Acc	keys	0	2
+key_christmaswish	_Key_ChristmasWish	keys	0	0
+key_crystaleye	Crystal Eye (key)	keys	0	2
+key_crystallamp	Crystal Lamp	keys	0	0
+key_ikanterbang	_Key_IkanTerbang	keys	0	2
+key_kakap	_Key_Kakap	keys	0	2
+key_louisadiary	LouisaDiary	keys	0	0
+key_mat_selector	Selector_Material	keys	0	2
+key_moonshard	_Key_Moonshard	keys	0	0
+key_moonshardblue	_Key_MoonshardBlue	keys	0	0
+key_mysticmines	MysticMinesPass	keys	0	2
+key_quizticket	_Key_QuizTicket	keys	0	2
+key_rune_selector	Selector_Rune	keys	0	0
+key_sandscale	Sand Scale	keys	0	1
+key_santa_select	_Key_SantaSelector	keys	0	0
+key_sapusapu	_Key_SapuSapu	keys	0	2
+key_shamanstone	Shaman Stone	keys	0	1
+key_silverkey	_Key_SilverKey	keys	0	0
+key_snapshotfilm	_Key_SnapshotFilm	keys	0	0
+key_soul_selector	Selector_Soul	keys	0	2
+key_spcCoin	Special Coin	keys	1	0
+key_spooky_selector	_Key_SpookySelector	keys	1	3
+key_spooky_treat	_Key_SpookyTreat	keys	1	0
+key_substat_selector	Substat Selector	keys	0	2
+key_summerShell	_Key_SummerShell	keys	0	2
+key_summer_select	_Key_SummerSelector	keys	0	3
+key_summertix	_Key_SummerBattleTicket	keys	0	2
+key_tongkol	_Key_Tongkol	keys	0	2
+key_water	Water	keys	0	0
+maid_body_alaster	Maid Body (Alaster)	equipments	1	2
+maid_body_amy	Maid Body (Amy)	equipments	1	2
+maid_body_chase	Maid Body (Chase)	equipments	1	2
+maid_body_claris	Maid Body (Claris)	equipments	1	2
+maid_body_edna	Maid Body (Edna)	equipments	1	2
+maid_body_elze	Maid Body (Elze)	equipments	1	2
+maid_body_louisa	Maid Body (Louisa)	equipments	1	2
+maid_body_zerav	Maid Body (Zerav)	equipments	1	2
+maid_eyepatch_chase	Maid Eyepatch (Chase)	equipments	1	0
+maid_eyepatch_elze	Maid Eyepatch (Elze)	equipments	1	2
+maid_eyepatch_zerav	Maid Mask (Zerav)	equipments	1	2
+maid_hair_alaster	Maid Hair (Alaster)	equipments	1	2
+maid_hair_amy	Maid Hair (Amy)	equipments	1	2
+maid_hair_chase	Maid Hair (Chase)	equipments	1	2
+maid_hair_claris	Maid Hair (Claris)	equipments	1	2
+maid_hair_edna	Maid Hair (Edna)	equipments	1	2
+maid_hair_elze	Maid Hair (Elze)	equipments	1	2
+maid_hair_louisa	Maid Hair (Louisa)	equipments	1	2
+maid_hair_zerav	Maid Hair (Zerav)	equipments	1	2
+maid_mask_alaster	Maid Mask (Alaster)	equipments	1	0
+maid_nekomimi_amy	Maid Nekomimi (Amy)	equipments	1	2
+maid_nekomimi_claris	Maid Nekomimi (Claris)	equipments	1	0
+maid_nekomimi_edna	Maid Nekomimi (Edna)	equipments	1	2
+maid_nekomimi_louisa	Maid Nekomimi (Louisa)	equipments	1	2
+maid_scarf_alaster	Maid Scarf (Alaster)	equipments	1	0
+maid_scarf_chase	Maid Scarf (Chase)	equipments	1	0
+maid_scarf_elze	Maid Scarf (Elze)	equipments	1	2
+maid_scarf_zerav	Maid Scarf (Zerav)	equipments	1	2
+maid_tail_amy	Maid Tail (Amy)	equipments	1	2
+maid_tail_claris	Maid Tail (Claris)	equipments	1	0
+maid_tail_edna	Maid Tail (Edna)	equipments	1	2
+maid_tail_louisa	Maid Tail (Louisa)	equipments	1	2
+maid_weapon_alaster	Maid SnS (Alaster)	equipments	1	2
+maid_weapon_amy	Maid Gauntlet (Amy)	equipments	1	2
+maid_weapon_chase	Maid Gun (Chase)	equipments	1	2
+maid_weapon_claris	Maid Sword (Claris)	equipments	1	2
+maid_weapon_edna	Maid Catalyst (Edna)	equipments	1	2
+maid_weapon_elze	Maid Spear (Elze)	equipments	1	2
+maid_weapon_louisa	Maid Bow (Louisa)	equipments	1	2
+maid_weapon_zerav	Maid Scythe (Zerav)	equipments	1	2
+mana_weapon_claris	Mana Sword (Claris)	equipments	0	2
+mana_weapon_claris_final	Mana Sword FinalBattle (Claris)	equipments	0	2
+mat_abyss_tear	T5_Abyssal_Tear	materials	0	0
+mat_ancientcore	T2_GuardianCore	materials	0	0
+mat_bait_1	FishBait	materials	0	0
+mat_birdegg	Bird Egg	materials	0	0
+mat_blufwogtounge	T3_BlufwogTounge	materials	0	0
+mat_boarTusk	T1_BoarTusk	materials	0	1
+mat_boguArrow	T1_ArrowTip	materials	0	1
+mat_boguHorn	T1_BoguHorn	materials	0	1
+mat_boguswordhilt	T3_BoguSwordHilt	materials	0	0
+mat_bone_1	BonePiece	materials	0	0
+mat_bone_2	LargeBone	materials	0	0
+mat_bone_3	SturdyBone	materials	0	0
+mat_bone_4	AncientBone	materials	0	1
+mat_bread	Bread	materials	0	0
+mat_creepercarapace	T4_BossA_HellCreeper	materials	0	0
+mat_crystaleye	T1_Crystal Eye (mat)	materials	0	2
+mat_ecnite	Ecnite	materials	0	2
+mat_fowl	Fowl	materials	0	0
+mat_gabaneye	T3_GabanRubyEye	materials	0	0
+mat_iridafeather	T3_IridaFeather	materials	0	0
+mat_lava_golem_core	T4_BossE_LavaGolem	materials	0	2
+mat_lavaslime	T4_BossC_LavaSlime	materials	0	0
+mat_lazuli	LapisLazuli	materials	0	0
+mat_leather_1	ThinHide	materials	0	0
+mat_leather_2	ToughHide	materials	0	0
+mat_leather_3	StrongHide	materials	0	0
+mat_leather_4	ApexHide	materials	0	1
+mat_managel	T1_Managel	materials	0	1
+mat_mardukjewel	T3_MardukJewel	materials	0	0
+mat_marlenehorn	T2_MarleneJewel	materials	0	2
+mat_meat	Raw Meat	materials	0	0
+mat_ore_1	Iron	materials	0	0
+mat_ore_2	Cobalt	materials	0	0
+mat_ore_3	Mythril	materials	0	0
+mat_ore_4	Obsidian	materials	0	1
+mat_pippifeather	T2_PippiFeather	materials	0	1
+mat_potato	Potato	materials	0	0
+mat_rice	Rice	materials	0	0
+mat_sandscale	T2_Sandscale (mat)	materials	0	1
+mat_shamask	T2_ShamanMask	materials	0	1
+mat_soul_1	ManaEssence	materials	0	0
+mat_soul_2	ManaDust	materials	0	0
+mat_soul_3	ManaShard	materials	0	0
+mat_soul_4	ManaSphere	materials	0	1
+mat_soul_abyssal	Soul_Abyssal	materials	0	4
+mat_soul_glacial	Soul_Glacial	materials	0	2
+mat_soul_inferno	Soul_Inferno	materials	0	2
+mat_soul_void	Soul_Void	materials	0	2
+mat_soul_wind	Soul_Gale	materials	0	0
+mat_speciceclaw	T2_SpecterClaw	materials	0	0
+mat_stronghorn	T1_Stronghorn	materials	0	2
+mat_thunderfur	T1_Thunderfur	materials	0	2
+mat_tincan	WornBoots	materials	0	0
+mat_warbogu	T4_BossB_WarBogu	materials	0	2
+mat_wedge	LapisWedge	materials	0	0
+mat_wood	Wood	materials	0	0
+mat_wyvern_fins	T4_BossD_Wyvern	materials	0	0
+mat_zrigalablade	T3_ZrigalaBladePiece	materials	0	0
+miria_claris_hair	Miria Hair (Claris)	equipments	1	0
+miria_face_claris	Miria Face (Claris)	equipments	1	0
+origin_body_claris	OG Body (Claris)	equipments	1	0
+rune_attack	Rune_Attack	runes	0	2
+rune_attack2	Rune_Attack2	runes	0	2
+rune_bravery	Rune_Bravery	runes	0	3
+rune_burst	Rune_Burst	runes	0	3
+rune_defense	Rune_Defense	runes	0	1
+rune_defense2	Rune_Defense2	runes	0	2
+rune_drain	Rune_Drain	runes	0	3
+rune_health	Rune_MaxHP	runes	0	1
+rune_health2	Rune_MaxHP2	runes	0	2
+rune_magna	Rune_EX_Magna	runes	0	4
+rune_mana	Rune_MaxMP	runes	0	1
+rune_mana2	Rune_MaxMP2	runes	0	2
+rune_omni	Rune_EX_Omni	runes	0	4
+rune_protection	Rune_Protection	runes	0	3
+rune_recharge	Rune_Recharge	runes	0	3
+rune_recharge2	Rune_Recharge2	runes	0	3
+rune_ruin	Rune_EX_Ruin	runes	0	4
+rune_shard	_RUNE_SHARD	materials	0	2
+rune_toughness	Rune_Toughness	runes	0	2
+rune_toughness2	Rune_Toughness2	runes	0	3
+rune_tranquility	Rune_Tranquility	runes	0	3
+rune_tranquility2	Rune_Tranquility2	runes	0	3
+rune_transmutation	Rune_EX_Transmutation	runes	0	4
+rune_wind	Rune_Wind	runes	0	3
+rune_wind2	Rune_Wind2	runes	0	3
+santa_body_alaster	Santa Body (Alaster)	equipments	1	3
+santa_body_amy	Santa Body (Amy)	equipments	1	3
+santa_body_chase	Santa Body (Chase)	equipments	1	3
+santa_body_claris	Santa Body (Claris)	equipments	1	3
+santa_body_edna	Santa Body (Edna)	equipments	1	3
+santa_body_elze	Santa Body (Elze)	equipments	1	3
+santa_body_louisa	Santa Body (Louisa)	equipments	1	3
+santa_body_zerav	Santa Body (Zerav)	equipments	1	3
+santa_hat	Santa Hat Heroes	equipments	1	0
+santa_zerav_hoodie	Santa Hoodie (Zerav)	equipments	1	0
+school_bag_alaster	School Bag (Alaster)	equipments	1	0
+school_bag_amy	School Bag (Amy)	equipments	1	0
+school_bag_chase	School Bag (Chase)	equipments	1	0
+school_bag_claris	School Bag (Claris)	equipments	1	0
+school_bag_edna	School Bag (Edna)	equipments	1	0
+school_bag_elze	School Bag (Elze)	equipments	1	0
+school_bag_louisa	School Bag (Louisa)	equipments	1	0
+school_bag_zerav	School Bag (Zerav)	equipments	1	2
+school_body_alaster	School Body (Alaster)	equipments	1	2
+school_body_amy	School Body (Amy)	equipments	1	0
+school_body_chase	School Body (Chase)	equipments	1	2
+school_body_claris	School Body (Claris)	equipments	1	2
+school_body_edna	School Body (Edna)	equipments	1	0
+school_body_elze	School Body (Elze)	equipments	1	2
+school_body_louisa	School Body (Louisa)	equipments	1	2
+school_body_zerav	School Body (Zerav)	equipments	1	2
+school_glasses_alaster	School Glasses (Alaster)	equipments	1	0
+school_glasses_amy	School Glasses (Amy)	equipments	1	0
+school_glasses_chase	School Glasses (Chase)	equipments	1	0
+school_glasses_claris	School Glasses (Claris)	equipments	1	0
+school_glasses_edna	School Glasses (Edna)	equipments	1	0
+school_glasses_elze	School Glasses (Elze)	equipments	1	0
+school_glasses_louisa	School Glasses (Louisa)	equipments	1	0
+school_glasses_zerav	School Glasses (Zerav)	equipments	1	2
+school_hair_alaster	School Hair (Alaster)	equipments	1	2
+school_hair_amy	School Hair (Amy)	equipments	1	0
+school_hair_chase	School Hair (Chase)	equipments	1	2
+school_hair_claris	School Hair (Claris)	equipments	1	2
+school_hair_edna	School Hair (Edna)	equipments	1	0
+school_hair_elze	School Hair (Elze)	equipments	1	0
+school_hair_louisa	School Hair (Louisa)	equipments	1	2
+school_hair_zerav	School Hair (Zerav)	equipments	1	2
+school_weapon_alaster	School Sns (Alaster)	equipments	1	2
+school_weapon_amy	School Gauntlet (Amy)	equipments	1	2
+school_weapon_chase	School Gun (Chase)	equipments	1	2
+school_weapon_claris	School Sword (Claris)	equipments	1	2
+school_weapon_edna	School Catalyst (Edna)	equipments	1	2
+school_weapon_elze	School Spear (Elze)	equipments	1	2
+school_weapon_louisa	School Bow (Louisa)	equipments	1	2
+school_weapon_zerav	School Scythe (Zerav)	equipments	1	2
+summer_airtank_elze	Summer AirTank (Elze)	equipments	1	2
+summer_anchor	Summer Scythe (Zerav)	equipments	1	2
+summer_ball	Summer Catalyst (Edna)	equipments	1	2
+summer_body_alaster	Summer body (Alaster)	equipments	1	2
+summer_body_amy	Summer Body (Amy)	equipments	1	2
+summer_body_chase	Summer Body (Chase)	equipments	1	2
+summer_body_claris	Summer body (Claris)	equipments	1	2
+summer_body_edna	Summer body (Edna)	equipments	1	2
+summer_body_elze	Summer Body (Elze)	equipments	1	2
+summer_body_louisa	Summer body (Louisa)	equipments	1	2
+summer_body_zerav	Summer body (Zerav)	equipments	1	2
+summer_fishingrod	Summer SnS (Alaster)	equipments	1	2
+summer_floater_amy	Summer Floater (Amy)	equipments	1	2
+summer_louisa_hat	Summer Hat (Louisa)	equipments	1	2
+summer_outerwear_alaster	Summer Outerwear (Alaster)	equipments	1	2
+summer_outerwear_amy	Summer Outerwear (Amy)	equipments	1	2
+summer_outerwear_chase	Summer Outerwear (Chase)	equipments	1	2
+summer_outerwear_claris	Summer Outerwear (Claris)	equipments	1	2
+summer_outerwear_edna	Summer Outerwear (Edna)	equipments	1	2
+summer_outerwear_louisa	Summer Outerwear (Louisa)	equipments	1	2
+summer_outerwear_zerav	Summer Outerwear (Zerav)	equipments	1	2
+summer_profile_alaster	Summer Profile (Alaster)	equipments	1	2
+summer_profile_amy	Summer Profile (Amy)	equipments	1	2
+summer_profile_chase	Summer Profile (Chase)	equipments	1	2
+summer_profile_claris	Summer Profile (Claris)	equipments	1	2
+summer_profile_edna	Summer Profile (Edna)	equipments	1	2
+summer_profile_elze	Summer Profile (Elze)	equipments	1	2
+summer_profile_louisa	Summer Profile (Louisa)	equipments	1	2
+summer_profile_zerav	Summer Profile (Zerav)	equipments	1	2
+summer_scubamask_elze	Summer Mask (Elze)	equipments	1	2
+summer_shades	Summer Shades	equipments	1	0
+summer_surf_claris	Summer Sword (Claris)	equipments	1	2
+summer_waterblaster_chase	Summer Water Blaster (Chase)	equipments	1	2
+throwable_gale	Throwable_Gale	consumables	0	0
+throwable_glacial	Throwable_Glacial	consumables	0	2
+throwable_void	Throwable_Void	consumables	0	2
+timeskip_body_amy	TimeSkip Body (Amy)	equipments	1	2
+timeskip_body_chase	Time Skip Body (Chase)	equipments	1	2
+timeskip_body_claris	Time Skip Body (Claris)	equipments	1	2
+timeskip_hair_amy	TimeSkip Hair (Amy)	equipments	1	2
+timeskip_hair_chase	Time Skip Hair (Chase)	equipments	1	2
+timeskip_hair_claris	TimeSkip Hair (Claris)	equipments	1	2
+timeskip_headgear_claris	TimeSkip HeadGear (Claris)	equipments	1	3
+amy_barehand	Bare Hands (Amy)	equipments	0	0
