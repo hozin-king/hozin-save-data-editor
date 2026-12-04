@@ -1,0 +1,138 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.hozinking.tahubulatsavetool'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.hozinking.tahubulatsavetool"
+        minSdk 24
+        targetSdk 34
+        versionCode 107
+        versionName "1.76.0"
+    }
+
+    // Keystore RILIS (push108 — remediasi publikasi): keystore
+    // TIDAK PERNAH di-commit lagi. CI mendekode keystore hasil
+    // ROTASI dari GitHub Secret KEYSTORE_B64 ke berkas
+    // sementara di luar repo dan menyerahkan lokasinya lewat
+    // env KEYSTORE_PATH. Build lokal: set KEYSTORE_PATH, atau
+    // letakkan keystore di root repo dengan nama lama
+    // (tahubulatsavetool.keystore — ter-.gitignore).
+    // Password HANYA dari env (KEYSTORE_PASSWORD / KEY_PASSWORD
+    // — di CI dari Secrets). Alias dari env KEY_ALIAS, bawaan
+    // "tahubulatsavetool". Config kondisional agar build lokal
+    // tetap jalan bila keystore belum ada (debug keystore AGP).
+    signingConfigs {
+        def ksPath = System.getenv("KEYSTORE_PATH") ?: "../tahubulatsavetool.keystore"
+        if (file(ksPath).exists()) {
+            release {
+                storeFile file(ksPath)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS") ?: "tahubulatsavetool"
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            // push76: R8 aktif (obfuscation nama kelas/method aplikasi
+            // + pemangkasan kode & resource). Permukaan yang namanya
+            // kontrak dengan pustaka native dan AndroidManifest dijaga
+            // lewat proguard-rules.pro — lihat berkas itu + CATATAN.
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            def ksPath = System.getenv("KEYSTORE_PATH") ?: "../tahubulatsavetool.keystore"
+            if (file(ksPath).exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    // Test worker JVM kena penyakit loopback yang sama dengan daemon
+    // Gradle — tanpa ini test executor crash sebelum test jalan.
+    testOptions {
+        unitTests.all {
+            it.jvmArgs("-Djava.net.preferIPv4Stack=true")
+            // .so Rust host untuk unit test JVM (dibangun task buildRustHost).
+        }
+    }
+
+    // push108: inti metode Kotlin (CookingGearCore +
+    // Ec2EnvelopeCore) — sejak model runtime build
+    // TIDAK mematerialkan badan asli apa pun (build
+    // tanpa kunci sama sekali). Yang dikompilasi dari
+    // pohon ini adalah STUB publik di src/stub/java
+    // (gagal tertutup); data rahasia kedua inti itu
+    // hidup di brain vault dan paket aplikasi yang
+    // mengarahkan ulang pemanggilnya ke vault lewat
+    // JNI. Penukar folder privat di bawah dipertahan-
+    // kan untuk build lokal Stella dari set privat
+    // (folder src/private/java tidak pernah
+    // ter-commit).
+    sourceSets {
+        main {
+            def sdePrivKotlin = file("src/private/java")
+            java.srcDir(sdePrivKotlin.exists() ? "src/private/java" : "src/stub/java")
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    // push94: RecyclerView untuk daftar entri MainActivity +
+    // editor field DetailActivity (sebelumnya ListView /
+    // ScrollView+LinearLayout).
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    testImplementation 'junit:junit:4.13.2'
+    // org.json di android.jar hanya stub di unit test JVM ("Stub!") —
+    // pakai implementasi asli supaya test bisa memakai JSONObject dkk.
+    testImplementation 'org.json:json:20240303'
+}
+
+// Build lib Rust (lihat rust/): host untuk unit test JVM,
+// arm64-v8a untuk APK (satu ABI 64-bit saja — keputusan Kas
+// 2 Des 2026). Task Android dipasang ke preBuild supaya .so
+// sudah ada sebelum AGP mengemas native lib; task host
+// dipasang ke unit test.
+tasks.register("buildRustHost", Exec) {
+    inputs.dir("../rust/src")
+    inputs.dir("../rust/data")
+    // push108: sumber asli lokal (gitignore) ikut menginvalidasi.
+    inputs.dir("../rust/data-private")
+    inputs.file("../rust/Cargo.toml")
+    inputs.file("../rust/Cargo.lock")
+    inputs.file("../rust/build-host.sh")
+    outputs.file("../rust/target/release/libhozincrypto.so")
+    commandLine("bash", "../rust/build-host.sh")
+}
+
+tasks.register("buildRustAndroid", Exec) {
+    inputs.dir("../rust/src")
+    inputs.dir("../rust/data")
+    inputs.dir("../rust/data-private")
+    inputs.file("../rust/Cargo.toml")
+    inputs.file("../rust/Cargo.lock")
+    inputs.file("../rust/build-android.sh")
+    outputs.file("src/main/jniLibs/arm64-v8a/libhozincrypto.so")
+    commandLine("bash", "../rust/build-android.sh")
+}
+
+tasks.matching { it.name == "testDebugUnitTest" }.configureEach { dependsOn("buildRustHost") }
+tasks.matching { it.name == "preBuild" }.configureEach { dependsOn("buildRustAndroid") }
