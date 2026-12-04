@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="update" path="." />
+    <external-path name="paktool" path="Pak TOOL/" />
+    <external-path name="bussidtool" path="Bussid TOOL/" />
+</paths>
