@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save Data Editor</string>
+    <string name="open_file">Buka file save</string>
+    <string name="save_file">Simpan</string>
+    <string name="decrypt_all">Decrypt semua</string>
+    <string name="no_file">Belum ada file dibuka. Ketuk "Buka file save" lalu pilih file .owndata atau .own Tahu Bulat.</string>
+    <string name="hint_detail">Ketuk entri untuk melihat isi dan mengeditnya.</string>
+    <string name="search_hint">Cari entri…</string>
+</resources>

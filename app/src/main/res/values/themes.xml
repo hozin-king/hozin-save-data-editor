@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SaveDataEditor" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textColorHint">@color/text_dim</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:buttonStyle">@style/Widget.SaveDataEditor.Button</item>
+    </style>
+
+    <style name="Widget.SaveDataEditor.Button" parent="android:Widget.Material.Button">
+        <item name="android:background">@color/accent</item>
+        <item name="android:textColor">#06281A</item>
+    </style>
+</resources>
