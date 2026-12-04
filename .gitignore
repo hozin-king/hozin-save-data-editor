@@ -1,0 +1,37 @@
+# ---- push108: berkas yang TIDAK PERNAH boleh ter-commit ----
+
+# Keystore rilis (lama maupun hasil rotasi): hanya hidup
+# sebagai GitHub Secret KEYSTORE_B64; CI mendekodenya ke
+# berkas sementara di luar repo.
+*.keystore
+*.jks
+
+# Material kunci/data asli untuk build lokal (CI memakai
+# env SDE_* dari Secrets). README.md-nya tetap ter-commit.
+rust/data-private/*
+!rust/data-private/README.md
+
+# Badan metode Kotlin asli (push108 lapis 2): CI
+# mematerialkan dari GitHub Secrets ke folder ini
+# sebelum Gradle jalan; build.gradle menukar stub
+# publik (app/src/stub/java) dengannya. Tidak pernah
+# ter-commit.
+app/src/private/
+
+# Keluaran build Rust (termasuk vault_keys_gen.rs hasil
+# bangkitan build.rs di OUT_DIR).
+rust/target/
+
+# .so hasil build Rust yang disalin Gradle ke jniLibs.
+app/src/main/jniLibs/
+
+# ---- Android / Gradle standar ----
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
